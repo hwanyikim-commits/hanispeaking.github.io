@@ -1,6 +1,6 @@
 ---
 title: "-기로 했는데: How to Say 'I Was Supposed to…, But' in Korean"
-subtitle: "When a plan or promise didn't go the way you planned"
+subtitle: "Say the plan first, then what comes next"
 description: "Learn -기로 했는데 with 5 easy real-life examples and the answer to the card news quiz."
 category: "Patterns"
 date: "2026-12-01"
@@ -8,9 +8,13 @@ read_time: "3"
 image: "../images/korean-patterns-giro.svg"
 ---
 
-**-기로 했는데**는 **"~하기로 했어요(정했어요, 약속했어요). 그런데…"**라는 뜻이에요. 미리 정한 계획이나 약속이 있었는데 **그대로 안 됐을 때** 써요. 앞에서 원래 계획을 말하고, 뒤에서 실제로 어떻게 됐는지 말해요.
+**-기로 했는데**는 **"~하기로 했어요(정했어요, 약속했어요)"**에 **-는데**가 붙은 말이에요. 먼저 정해 둔 계획이나 약속을 말하고, 뒤에 그와 관련된 말을 이어서 해요.
 
-**-기로 했는데** means "I/we were supposed to…, but." Use it when you had a plan or made a promise, but things didn't go that way. First you say the plan. Then you say what really happened.
+계획이 바뀌거나 그대로 안 됐을 때 **"~하기로 했는데, 그런데…"**처럼 많이 써요. 또 **"내일 친구랑 만나기로 했는데 같이 갈래요?"**처럼, 질문이나 제안을 하기 전에 상황을 먼저 알려 줄 때도 써요.
+
+**-기로 했는데** is **-기로 했어요** ("I/we decided or agreed to…") plus **-는데**. You say the plan first, then add what comes next.
+
+It's often used like "was supposed to…, but" when a plan changed or didn't happen. It can also set the scene before a question or suggestion: **내일 친구랑 만나기로 했는데 같이 갈래요?** (I'm meeting a friend tomorrow. Want to come?)
 
 [rule] 만드는 법 / How to make it || -기로 하다 (to decide, to agree) + -았/었는데 (but) → -기로 했는데
 

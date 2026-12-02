@@ -1,36 +1,58 @@
 ---
 title: "-기로 했는데: How to Say 'I Was Supposed to…, But' in Korean"
-subtitle: "5 real-life ways to use it, plus the quiz answer"
+subtitle: "When a plan or promise didn't go the way you planned"
 description: "Learn -기로 했는데 with 5 easy real-life examples and the answer to the card news quiz."
 category: "Patterns"
 date: "2026-12-01"
-read_time: "2"
+read_time: "3"
 image: "../images/korean-patterns-giro.svg"
 ---
 
-**-기로 했는데** = "was supposed to…, but"
+**-기로 했는데**는 **"~하기로 했어요(정했어요, 약속했어요). 그런데…"**라는 뜻이에요. 미리 정한 계획이나 약속이 있었는데 **그대로 안 됐을 때** 써요. 앞에서 원래 계획을 말하고, 뒤에서 실제로 어떻게 됐는지 말해요.
 
-There was a plan. It didn't happen.
+**-기로 했는데** means "I/we were supposed to…, but." Use it when you had a plan or made a promise, but things didn't go that way. First you say the plan. Then you say what really happened.
+
+[rule] 만드는 법 / How to make it || -기로 하다 (to decide, to agree) + -았/었는데 (but) → -기로 했는데
 
 [key] **친구랑 영화 보기로 했는데 표가 없었어요.** || My friend and I were supposed to see a movie, but there were no tickets.
 
-## 1. With friends
+## 1. 친구와 한 약속 / A plan with a friend
+
+친구와 정한 약속을 못 지킬 때, 이유를 같이 말하면서 미안한 마음을 전해요.
+
+When you can't keep a plan with a friend, use it to explain why and say sorry.
 
 [casual] **오늘 같이 공부하기로 했는데 일이 생겼어. 미안해!** || We were supposed to study together today, but something came up. Sorry!
 
-## 2. At work
+## 2. 바뀐 일정 / A schedule that changed
 
-[polite] **회의는 3시에 하기로 했는데 4시로 바뀌었어요.** || The meeting was supposed to be at 3, but it moved to 4.
+정해진 일정이 바뀌었을 때 알려 주는 말이에요. 앞에 **원래**를 붙이면 "처음 계획은 이거였어요"라는 느낌이 더 분명해져요.
 
-## 3. Out and about
+Use it to tell someone a schedule changed. Add **원래** (originally) in front to make it even clearer.
+
+[polite] **회의는 원래 3시에 하기로 했는데 4시로 바뀌었어요.** || The meeting was supposed to be at 3, but it moved to 4.
+
+## 3. 생각지 못한 일 / Something unexpected
+
+정해 둔 계획이 있었는데, 생각지 못한 일 때문에 못 했을 때 써요.
+
+Use it when something unexpected stopped your plan.
 
 [polite] **오늘 머리 자르기로 했는데 미용실이 문을 닫았어요.** || I was supposed to get a haircut today, but the salon was closed.
 
-## 4. A promise to yourself
+## 4. 나와의 약속 / A promise to yourself
+
+다른 사람과의 약속만이 아니에요. 스스로 정한 목표를 못 지켰을 때도 써요.
+
+It's not only for plans with other people. You can use it for a goal you set for yourself, too.
 
 [polite] **매일 일기 쓰기로 했는데 3일만 썼어요.** || I was supposed to write in my diary every day, but I only did it for 3 days.
 
-## 5. Someone else's promise
+## 5. 다른 사람이 한 약속 / Someone else's promise
+
+다른 사람이 하기로 한 일을 안 했을 때도 써요. 조금 아쉽거나 속상한 마음이 들어 있어요.
+
+Use it when someone else didn't do what they said they would. It often shows you're a little disappointed.
 
 [casual] **동생이 청소하기로 했는데 또 안 했어.** || My brother was supposed to clean, but he didn't again.
 

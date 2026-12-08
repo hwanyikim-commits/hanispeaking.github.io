@@ -2,6 +2,8 @@
 title: "눈치, 겸손, 정 — 교과서엔 없는 한국인의 마음 표현 3가지"
 subtitle: "Three Korean expressions textbooks don't teach, but Koreans use every day"
 category: "Korean in Real Life"
+thumb_ko: "눈치 · 겸손 · 정"
+hook: "3 words textbooks skip"
 description: "눈치, 겸손, 정 — 사전에는 나오지만 교과서엔 안 나오는, 한국 사람의 마음이 담긴 표현 3가지를 실제 대화로 배워보세요."
 date: "2026-10-09"
 read_time: "4"

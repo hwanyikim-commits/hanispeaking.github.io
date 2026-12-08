@@ -3,6 +3,8 @@ title: "-(으)ㄴ/는 것 같아요: How Koreans Say 'I Think' Without Sounding 
 subtitle: "The softest way to share a guess or an opinion in Korean"
 description: "Learn how Koreans use -(으)ㄴ/는 것 같아요 to guess and to soften their opinions, see how to make it with verbs and adjectives, and find out when it sounds too vague."
 category: "Patterns"
+thumb_ko: "-(으)ㄴ/는 것 같아요"
+hook: "Say 'I think' softly"
 date: "2026-10-21"
 read_time: "5"
 image: "../images/korean-patterns-i-think.webp"

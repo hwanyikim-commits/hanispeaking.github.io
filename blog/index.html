@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
 <style>
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');font-weight:700;font-display:swap}
 :root{
   --cream:#FAF4E7; --white:#fff; --paper:#FFFCF7; --ink:#241D18; --body:#5F564C;
   --muted:#8A8177; --amber:#D9942F; --amber-dark:#B9761E; --line:#E8DED0; --chip:#F4EEE5;
@@ -54,8 +55,16 @@ button,input{font:inherit}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .card{background:white;border:1px solid #E9E2D8;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-height:100%;box-shadow:0 8px 24px rgba(70,50,20,.06);transition:transform .18s ease,box-shadow .18s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(70,50,20,.10)}
-.thumb{aspect-ratio:1.65/1;background:#EFE7DC;overflow:hidden}
-.thumb{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:0;background:linear-gradient(135deg,#F8E9D1,#FFF9EF);color:#49331F}.thumb-pattern img{width:100%;height:100%;object-fit:cover}.thumb-life{padding:22px 24px;background:linear-gradient(135deg,#EDE8DE,#FCFAF4);color:#3D453D}.thumb-type{font-size:10px;font-weight:850;letter-spacing:.16em;color:#A86D27}.thumb-life .thumb-type{color:#697761}.thumb-heading{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:clamp(22px,2.5vw,32px);font-weight:850;line-height:1.12;letter-spacing:-.025em;margin:11px 0}.thumb-caption{font-size:11px;line-height:1.5;color:#756452}
+.cat-desc{margin:-8px 0 26px;font-size:15px;line-height:1.6;color:#6B625A}
+.thumb{position:relative;aspect-ratio:1.65/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:46px 22px 22px;color:#fff;text-align:center}
+.t-deep{background:#24493E}.t-ways{background:#B0432A}.t-life{background:#3A2A18}
+.t-top{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.t-pill{font-size:10px;font-weight:800;letter-spacing:.06em;border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:4px 10px}
+.t-brand{font-size:10px;font-weight:900;letter-spacing:.14em}
+.t-ko{background:#fff;color:#241D18;font-size:clamp(17px,1.7vw,21px);font-weight:800;padding:8px 16px;border-radius:10px;word-break:keep-all;max-width:100%}
+.t-hook{font-size:clamp(20px,2.1vw,26px);font-weight:850;line-height:1.2;letter-spacing:-.02em;word-break:keep-all}
+.meta-top{font-size:13px;color:#857B72;margin-bottom:8px}
+.card h2{word-break:keep-all}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .category{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark);font-weight:900;margin-bottom:9px}
 .card h2{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:800;font-size:21px;line-height:1.3;letter-spacing:-.025em;margin:0 0 10px}
@@ -102,6 +111,35 @@ footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font
   .cta-actions{width:100%;flex-direction:column}
   .cta-btn{width:100%}
 }
+.grid{display:block}
+.c-feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;align-items:center;transition:opacity .15s}
+.c-feat:hover .c-thumb{filter:brightness(.98)}
+.c-ftext h2{font-size:clamp(30px,3.4vw,42px);line-height:1.15;font-weight:850;letter-spacing:-.03em;margin:14px 0 14px;word-break:keep-all}
+.c-ftext p{font-size:17px;line-height:1.6;color:#6B625A;margin:0}
+.c-new{display:inline-block;background:#C0512F;color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.c-go{display:inline-block;margin-top:20px;font-size:15px;font-weight:800;color:#9A6416}
+.c-thumb{position:relative;aspect-ratio:1.65/1;border-radius:16px;display:flex;align-items:center;justify-content:center;padding:40px 24px 24px;text-align:center}
+.c-pill{position:absolute;top:14px;left:16px;font-size:10px;font-weight:800;letter-spacing:.06em;border:1px solid;border-radius:999px;padding:4px 10px}
+.c-ko{font-size:clamp(24px,2.4vw,30px);font-weight:850;letter-spacing:-.02em;line-height:1.3;word-break:keep-all}
+.c-thumb.big .c-ko{font-size:clamp(34px,4vw,50px)}
+.c-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;margin-top:64px;padding-top:48px;border-top:1px solid #E8DED0}
+.c-card{display:flex;flex-direction:column}
+.c-card:hover .c-thumb{filter:brightness(.97)}
+.c-body{padding:16px 2px 0}
+.c-body h3{font-size:20px;line-height:1.3;font-weight:800;letter-spacing:-.02em;margin:0 0 6px;word-break:keep-all}
+.c-body p{font-size:14px;line-height:1.55;color:#6B625A;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-meta{font-size:12px;color:#857B72}
+@media(max-width:860px){.c-feat{grid-template-columns:1fr;gap:20px}.c-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.c-grid{grid-template-columns:1fr;gap:32px}}
+.fx{overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;text-align:left;padding:20px 24px;color:#fff}
+.fx-a,.fx-b{position:absolute;inset:0;pointer-events:none}
+.fx-a{background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.08))}
+.fx-b{background:rgba(255,255,255,.12)}
+.fx-top{position:relative;display:flex;justify-content:space-between;font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(255,255,255,.92)}
+.fx-ko{position:relative;font-family:'GmarketSans','Pretendard',sans-serif;font-size:clamp(26px,2.6vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.2;word-break:keep-all;text-shadow:0 1px 2px rgba(0,0,0,.08)}
+.fx.big .fx-ko{font-size:clamp(38px,4.3vw,56px)}
+.fx-bot{position:relative;display:flex;align-items:center;gap:10px;font-size:10px;font-weight:800;letter-spacing:.18em;color:rgba(255,255,255,.88)}
+.fx-line{width:28px;height:2px;background:#fff}
 </style>
 </head>
 <body>
@@ -122,8 +160,8 @@ footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font
   <div class="hero-inner">
     <div>
       <p class="eyebrow">Korean Blog</p>
-      <h1>Korean Patterns</h1>
-      <p class="hero-sub">Real expressions. Clear explanations. For your everyday Korean.</p>
+      <h1>Real Korean, Explained</h1>
+      <p class="hero-sub">Natural patterns, ways to answer, and the culture behind everyday Korean.</p>
     </div>
     <div class="hero-note">
       <p>Learn it.<br>Use it.<br>Make it yours.</p>
@@ -146,6 +184,7 @@ footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font
     </div>
     <div class="sort">Latest ↓</div>
   </div>
+  <p id="cat-desc" class="cat-desc"></p>
 
   <section id="grid" class="grid">
     <div class="loading">Loading posts...</div>
@@ -173,7 +212,12 @@ footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font
 const REPO = 'hwanyikim-commits/hanispeaking.github.io';
 const BRANCH = 'main';
 const POSTS_DIR = 'blog/posts';
-const PER_PAGE = 6;
+const PER_PAGE = 24;
+const CATS = {
+  'Patterns': {grad:'linear-gradient(135deg,#3E9479 0%,#2C7A62 100%)', desc:'Natural Korean patterns, explained with real examples and conversations you can copy.'},
+  'Korean in Real Life': {grad:'linear-gradient(135deg,#D7A35A 0%,#C08940 100%)', desc:'The culture and relationships behind the words. What textbooks don\'t explain.'}
+};
+const ALL_DESC = 'Every post shows real Korean you can use today, with examples and conversations.';
 const FALLBACK_FILES = [
   '2026-09-13-eulyeogoyo.md',
   '2026-09-12-geureogeyo.md',
@@ -201,6 +245,8 @@ function parseFrontMatter(text, filename){
     filename,
     title: meta.title || filename.replace(/\.md$/,''),
     category: meta.category || 'Patterns',
+    hook: meta.hook || '',
+    thumbKo: meta.thumb_ko || '',
     description: meta.description || '',
     date: meta.date || filename.slice(0,10),
     image: meta.image || '../images/practice.jpg',
@@ -251,32 +297,33 @@ function filteredPosts(){
   });
 }
 
+
+
+function noOf(post){const asc=[...allPosts].sort((a,b)=>a.date.localeCompare(b.date)||a.filename.localeCompare(b.filename));return String(asc.indexOf(post)+1).padStart(2,'0')}
+function thumb(post,big){const c=CATS[post.category]||CATS['Patterns'];const n=Number(noOf(post));const s=(n*7)%18;return `
+<div class="c-thumb fx ${big?'big':''}" style="background:${c.grad}">
+  <span class="fx-a" style="clip-path:polygon(${50+s}% 100%,100% ${22+s}%,100% 100%)"></span>
+  <span class="fx-b" style="clip-path:polygon(${22+s}% 100%,100% ${62+s/2}%,100% 100%)"></span>
+  <div class="fx-top"><span>${escapeHtml(post.category).toUpperCase()}</span><span>No. ${String(n).padStart(2,'0')}</span></div>
+  <div class="fx-ko" lang="ko">${escapeHtml(post.thumbKo||post.title)}</div>
+  <div class="fx-bot"><span class="fx-line"></span>HANI, KOREAN</div>
+</div>`}
+
 function render(){
-  const grid = document.getElementById('grid');
-  const posts = filteredPosts();
-  const pageCount = Math.max(1, Math.ceil(posts.length / PER_PAGE));
-  if(currentPage > pageCount) currentPage = pageCount;
-  const start = (currentPage - 1) * PER_PAGE;
-  const visible = posts.slice(start, start + PER_PAGE);
-
-  if(!visible.length){
-    grid.innerHTML = '<div class="empty">No posts found yet.</div>';
-  }else{
-    grid.innerHTML = visible.map(post => `
-      <a class="card" href="post.html?file=${encodeURIComponent(post.filename)}">
-        <div class="thumb ${post.category === 'Korean in Real Life' ? 'thumb-life' : 'thumb-pattern'}">${post.category === 'Korean in Real Life' ? '<div class="thumb-type">KOREAN IN REAL LIFE</div><div class="thumb-heading">Korean in<br>Real Life</div><div class="thumb-caption">Culture · Context · Communication</div>' : `<img src="${escapeHtml(post.image)}" alt="">`}</div>
-        <div class="card-body">
-          <div class="category">${escapeHtml(post.category)}</div>
-          <h2>${escapeHtml(post.title)}</h2>
-          <p class="desc">${escapeHtml(post.description)}</p>
-          <div class="meta">${formatDate(post.date)} · ${escapeHtml(post.readTime)} min read</div>
-        </div>
-      </a>
-    `).join('');
-  }
-  renderPagination(pageCount);
+  const posts=filteredPosts(); const grid=document.getElementById('grid');
+  const d=document.getElementById('cat-desc'); if(d) d.textContent=(activeCategory==='All'?ALL_DESC:(CATS[activeCategory]||{}).desc||'')+' · '+posts.length+(posts.length===1?' post':' posts');
+  if(!posts.length){grid.innerHTML='<div class="empty">No posts found yet.</div>';return}
+  const [f,...rest]=posts;
+  grid.innerHTML=`
+  <a class="c-feat" href="post.html?file=${encodeURIComponent(f.filename)}">
+    ${thumb(f,true)}
+    <div class="c-ftext"><span class="c-new">New</span><h2>${escapeHtml(f.hook||f.title)}</h2><p>${escapeHtml(f.description)}</p><span class="c-go">Read the lesson →</span></div>
+  </a>
+  <div class="c-grid">${rest.map(p=>`
+    <a class="c-card" href="post.html?file=${encodeURIComponent(p.filename)}">${thumb(p)}
+      <div class="c-body"><h3>${escapeHtml(p.hook||p.title)}</h3><p>${escapeHtml(p.description)}</p><div class="c-meta">${formatDate(p.date)} · ${escapeHtml(p.readTime)} min read</div></div>
+    </a>`).join('')}</div>`;
 }
-
 function renderPagination(pageCount){
   const el = document.getElementById('pagination');
   if(pageCount <= 1){ el.innerHTML = ''; return; }

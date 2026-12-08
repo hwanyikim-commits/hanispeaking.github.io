@@ -1,7 +1,9 @@
 ---
 title: 맞아요 vs 그쵸 vs 그러게요 vs 그러니까요
 subtitle: Four natural ways to agree in Korean — and how the nuance changes
-category: Korean in Real Life
+category: "Patterns"
+thumb_ko: "맞아요 · 그쵸 · 그러게요"
+hook: "Stop saying only 맞아요"
 description: 맞아요만 쓰고 있나요? 한국인이 자주 쓰는 네 가지 동의 표현의 차이를 한국어와 영어로 함께 알아보세요.
 date: 2026-09-14
 image: ../images/practice.jpg

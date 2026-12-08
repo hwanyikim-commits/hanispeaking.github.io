@@ -3,6 +3,8 @@ title: "-나 봐요 / -(으)ㄴ가 봐요: How to Say 'It Looks Like...' in Kore
 subtitle: "A natural way to make a guess from what you notice"
 description: "Learn how Koreans use -나 봐요 and -(으)ㄴ가 봐요 to make natural guesses, with everyday conversations and a simple comparison with 것 같아요."
 category: "Patterns"
+thumb_ko: "-나 봐요"
+hook: "Guess from what you see"
 date: "2026-10-30"
 read_time: "5"
 image: "../images/korean-patterns-looks-like.svg"

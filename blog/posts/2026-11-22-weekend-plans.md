@@ -1,8 +1,10 @@
 ---
 title: "Are You Free This Weekend? 6 Ways to Answer in Korean"
 subtitle: "Talk about your plans, say maybe, and suggest another day like a Korean"
-description: "Learn how Koreans answer '이번 주말에 시간 돼?' with -기로 했어요, -(으)려고요, -(으)ㄹ 수도 있어요, -(으)ㄹ게요 and -(으)면 좋을 것 같아요, with easy examples, real conversations, and the answer to the card news quiz."
+description: "Learn how Koreans answer '이번 주말에 시간 돼?' with -기로 했어요, -(으)려고요, -(으)ㄹ 수도 있어요, -(으)ㄹ게요 and -(으)면 좋을 것 같아요, with easy examples and real conversations."
 category: "Patterns"
+thumb_ko: "이번 주말에 시간 돼?"
+hook: "Are you free this weekend? 6 answers"
 date: "2026-11-22"
 read_time: "5"
 image: "../images/korean-patterns-weekend-plans.svg"

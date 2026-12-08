@@ -2,6 +2,8 @@
 title: "나이와 관계 — 한국어에서 말이 달라지는 진짜 이유"
 subtitle: "In Korean, age and relationship decide how you speak"
 category: "Korean in Real Life"
+thumb_ko: "반말 vs 존댓말"
+hook: "When can you use 반말?"
 description: "한국 친구가 반말하면 나도 반말해도 될까요? 한국어에서 반말과 존댓말을 정하는 두 가지, 나이와 관계를 실제 대화로 알아봐요."
 date: "2026-10-26"
 read_time: "4"

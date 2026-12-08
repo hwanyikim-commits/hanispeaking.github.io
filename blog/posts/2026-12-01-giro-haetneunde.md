@@ -2,7 +2,7 @@
 title: "-기로 했는데: How to Say 'I Was Supposed to…, But' in Korean"
 subtitle: "Say the plan first, then what comes next"
 description: "Explain why a plan didn't happen, with 5 everyday examples you can use right away."
-category: "Patterns"
+category: "Pattern Deep Dive"
 thumb_ko: "-기로 했는데"
 hook: "When plans fall through"
 date: "2026-12-01"

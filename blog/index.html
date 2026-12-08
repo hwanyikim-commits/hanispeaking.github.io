@@ -179,7 +179,8 @@ footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font
   <div class="controls">
     <div class="filters" role="group" aria-label="Blog categories">
       <button class="filter active" data-category="All">All</button>
-      <button class="filter" data-category="Patterns">Patterns</button>
+      <button class="filter" data-category="Pattern Deep Dive">Pattern Deep Dive</button>
+      <button class="filter" data-category="Ways to Say It">Ways to Say It</button>
       <button class="filter" data-category="Korean in Real Life">Korean in Real Life</button>
     </div>
     <div class="sort">Latest ↓</div>
@@ -214,7 +215,8 @@ const BRANCH = 'main';
 const POSTS_DIR = 'blog/posts';
 const PER_PAGE = 24;
 const CATS = {
-  'Patterns': {grad:'linear-gradient(135deg,#3E9479 0%,#2C7A62 100%)', desc:'Natural Korean patterns, explained with real examples and conversations you can copy.'},
+  'Pattern Deep Dive': {grad:'linear-gradient(135deg,#3E9479 0%,#2C7A62 100%)', desc:'One pattern, fully explained: what it means, when Koreans use it, and real conversations to copy.'},
+  'Ways to Say It': {grad:'linear-gradient(135deg,#E57A57 0%,#D05F3E 100%)', desc:'One everyday situation, several natural ways to say it. Learn which one fits and why.'},
   'Korean in Real Life': {grad:'linear-gradient(135deg,#D7A35A 0%,#C08940 100%)', desc:'The culture and relationships behind the words. What textbooks don\'t explain.'}
 };
 const ALL_DESC = 'Every post shows real Korean you can use today, with examples and conversations.';
@@ -244,7 +246,7 @@ function parseFrontMatter(text, filename){
   return {
     filename,
     title: meta.title || filename.replace(/\.md$/,''),
-    category: meta.category || 'Patterns',
+    category: (!meta.category || meta.category === 'Patterns') ? 'Pattern Deep Dive' : meta.category,
     hook: meta.hook || '',
     thumbKo: meta.thumb_ko || '',
     description: meta.description || '',
@@ -300,7 +302,7 @@ function filteredPosts(){
 
 
 function noOf(post){const asc=[...allPosts].sort((a,b)=>a.date.localeCompare(b.date)||a.filename.localeCompare(b.filename));return String(asc.indexOf(post)+1).padStart(2,'0')}
-function thumb(post,big){const c=CATS[post.category]||CATS['Patterns'];const n=Number(noOf(post));const s=(n*7)%18;return `
+function thumb(post,big){const c=CATS[post.category]||CATS['Pattern Deep Dive'];const n=Number(noOf(post));const s=(n*7)%18;return `
 <div class="c-thumb fx ${big?'big':''}" style="background:${c.grad}">
   <span class="fx-a" style="clip-path:polygon(${50+s}% 100%,100% ${22+s}%,100% 100%)"></span>
   <span class="fx-b" style="clip-path:polygon(${22+s}% 100%,100% ${62+s/2}%,100% 100%)"></span>

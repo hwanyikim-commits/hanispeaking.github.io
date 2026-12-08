@@ -2,7 +2,7 @@
 title: "-거든(요): How Koreans Really Say 'Because…'"
 subtitle: "Say your point first, then add the reason the other person doesn't know"
 description: "Learn how Koreans use -거든(요) instead of 왜냐하면 … 때문이에요 to give a reason or background, with easy examples and real conversations."
-category: "Patterns"
+category: "Pattern Deep Dive"
 thumb_ko: "-거든요"
 hook: "Stop saying 왜냐하면"
 date: "2026-11-22"

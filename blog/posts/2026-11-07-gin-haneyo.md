@@ -2,7 +2,7 @@
 title: "-기는 하네요 (-긴 하네요): How to Say 'OK, It's True… But' in Korean"
 subtitle: "Say OK to one part, and keep the rest for later"
 description: "Learn how Koreans use -기는 하네요 (-긴 하네요) to agree with one part but not everything, with easy examples and real conversations."
-category: "Patterns"
+category: "Pattern Deep Dive"
 thumb_ko: "-기는 하네요"
 hook: "Agree… but not completely"
 date: "2026-11-07"

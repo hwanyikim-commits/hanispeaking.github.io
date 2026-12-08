@@ -1,77 +1,95 @@
 ---
 title: "-기로 했는데: How to Say 'I Was Supposed to…, But' in Korean"
 subtitle: "Say the plan first, then what comes next"
-description: "Explain why a plan didn't happen, with 5 everyday examples you can use right away."
+description: "Learn how Koreans use -기로 했는데 to explain why a plan didn't happen, with easy examples and real conversations."
 category: "Pattern Deep Dive"
 thumb_ko: "-기로 했는데"
 hook: "When plans fall through"
 date: "2026-12-01"
-read_time: "3"
+read_time: "4"
 image: "../images/korean-patterns-giro.svg"
 ---
 
-**-기로 했는데**는 **"~하기로 했어요(정했어요, 약속했어요)"**에 **-는데**가 붙은 말이에요. 먼저 정해 둔 계획이나 약속을 말하고, 뒤에 그와 관련된 말을 이어서 해요.
+You told your friend you'd work out together today. But you woke up with a fever.
 
-계획이 바뀌거나 그대로 안 됐을 때 **"~하기로 했는데, 그런데…"**처럼 많이 써요. 또 **"내일 친구랑 만나기로 했는데 같이 갈래요?"**처럼, 질문이나 제안을 하기 전에 상황을 먼저 알려 줄 때도 써요.
+[literal] 우리는 오늘 운동하기로 결정했어요. 그런데 열이 나요. || We decided to work out today. But I have a fever.
 
-**-기로 했는데** is **-기로 했어요** ("I/we decided or agreed to…") plus **-는데**. You say the plan first, then add what comes next.
+[key] 오늘 같이 운동하기로 했는데 열이 나서 못 갈 것 같아. || We were supposed to work out together today, but I have a fever, so I don't think I can go.
 
-It's often used like "was supposed to…, but" when a plan changed or didn't happen. It can also set the scene before a question or suggestion: **내일 친구랑 만나기로 했는데 같이 갈래요?** (I'm meeting a friend tomorrow. Want to come?)
+The first one sounds like a report. The second one ==says the plan and the problem in one sentence==.
 
-[rule] 만드는 법 / How to make it || -기로 하다 (to decide, to agree) + -았/었는데 (but) → -기로 했는데
+## 1. Meaning
 
-[key] **친구랑 영화 보기로 했는데 표가 없었어요.** || My friend and I were supposed to see a movie, but there were no tickets.
+-기로 했는데 means "was supposed to…, but." You say ==the plan first==, then what happened.
 
-## 1. 친구와 한 약속 / A plan with a friend
+[polite] 오늘 머리 자르기로 했는데 미용실이 문을 닫았어요. || I was supposed to get a haircut today, but the salon was closed.
 
-친구와 정한 약속을 못 지킬 때, 이유를 같이 말하면서 미안한 마음을 전해요.
+[casual] 이번 달엔 돈 안 쓰기로 했는데 벌써 옷을 두 벌이나 샀어. || I wasn't supposed to spend money this month, but I already bought two pieces of clothing.
 
-When you can't keep a plan with a friend, use it to explain why and say sorry.
+It can also ==set the scene before a question or suggestion==.
 
-[casual] **오늘 같이 공부하기로 했는데 일이 생겼어. 미안해!** || We were supposed to study together today, but something came up. Sorry!
+[casual] 내일 친구들이랑 바다 가기로 했는데 너도 갈래? || I'm going to the beach with friends tomorrow. Want to come?
 
-## 2. 바뀐 일정 / A schedule that changed
+## 2. How to Make It
 
-정해진 일정이 바뀌었을 때 알려 주는 말이에요. 앞에 **원래**를 붙이면 "처음 계획은 이거였어요"라는 느낌이 더 분명해져요.
+Add -기로 했는데 to a verb stem. 받침 doesn't matter.
 
-Use it to tell someone a schedule changed. Add **원래** (originally) in front to make it even clearer.
+[rule] Verbs → -기로 했는데 || 만나다 → 만나기로 했는데 / 읽다 → 읽기로 했는데
 
-[polite] **회의는 원래 3시에 하기로 했는데 4시로 바뀌었어요.** || The meeting was supposed to be at 3, but it moved to 4.
+[rule] Not doing it → 안 + verb || 안 마시다 → 안 마시기로 했는데 / 안 늦다 → 안 늦기로 했는데
 
-## 3. 생각지 못한 일 / Something unexpected
+[rule] 하다 verbs → keep 하 || 청소하다 → 청소하기로 했는데 / 저축하다 → 저축하기로 했는데
 
-정해 둔 계획이 있었는데, 생각지 못한 일 때문에 못 했을 때 써요.
+Add 원래 (originally) in front to make the plan even clearer.
 
-Use it when something unexpected stopped your plan.
+[polite] 원래 3시에 만나기로 했는데 4시로 바뀌었어요. || We were supposed to meet at 3, but it changed to 4.
 
-[polite] **오늘 머리 자르기로 했는데 미용실이 문을 닫았어요.** || I was supposed to get a haircut today, but the salon was closed.
+[casual] 매일 일기 쓰기로 했는데 3일만 썼어. || I was supposed to write in my diary every day, but I only did it for 3 days.
 
-## 4. 나와의 약속 / A promise to yourself
+## 3. In Conversation
 
-다른 사람과의 약속만이 아니에요. 스스로 정한 목표를 못 지켰을 때도 써요.
+You'll hear it when someone asks why a plan didn't happen, or before a request.
 
-It's not only for plans with other people. You can use it for a goal you set for yourself, too.
+[dialogue] WITH A FRIEND || A: 왜 혼자 왔어? 수진이는? / B: 같이 오기로 했는데 갑자기 일이 생겼대. || A: Why did you come alone? Where's Sujin? / B: We were supposed to come together, but she said something came up.
 
-[polite] **매일 일기 쓰기로 했는데 3일만 썼어요.** || I was supposed to write in my diary every day, but I only did it for 3 days.
+[dialogue] AT HOME || A: 너 오늘 수영장 안 가? / B: 가기로 했는데 너무 피곤해서 내일 가려고. || A: Aren't you going to the pool today? / B: I was going to, but I'm too tired. I'll go tomorrow.
 
-## 5. 다른 사람이 한 약속 / Someone else's promise
+[dialogue] AT A RESTAURANT || A: 예약하셨어요? / B: 네, 친구가 7시로 예약하기로 했는데 이름 한번 확인해 주시겠어요? || A: Do you have a reservation? / B: Yes, my friend was supposed to book for 7. Could you check the name?
 
-다른 사람이 하기로 한 일을 안 했을 때도 써요. 조금 아쉽거나 속상한 마음이 들어 있어요.
+[dialogue] WITH A ROOMMATE || A: 쓰레기 아직 안 버렸어? / B: 아, 오늘 내가 버리기로 했는데 비가 와서… 이따 버릴게. || A: You haven't taken out the trash yet? / B: Oh, I was supposed to today, but it was raining… I'll do it later.
 
-Use it when someone else didn't do what they said they would. It often shows you're a little disappointed.
+In the third one, there's no problem. -기로 했는데 just ==gives the background before a request==.
 
-[casual] **동생이 청소하기로 했는데 또 안 했어.** || My brother was supposed to clean, but he didn't again.
+## 4. Compare
 
-## Quiz answer
+-기로 했어요 only says the plan. -기로 했는데 ==adds what comes next==.
+
+[compare] -기로 했어요 || 다음 주에 같이 캠핑 가기로 했어요. || We decided to go camping next week. || Just the plan.
+
+[compare] -기로 했는데 || 다음 주에 같이 캠핑 가기로 했는데 비 소식이 있어요. || We were supposed to go camping next week, but rain is in the forecast. || The plan, plus what comes next.
+
+If you broke a promise to someone, a reason alone ==can sound like an excuse==. Add "sorry."
+
+[example] 도와주기로 했는데 바빴어요. (△) || Sounds like an excuse.
+
+[key] 도와주기로 했는데 못 가서 정말 미안해요. || I was supposed to help, and I'm really sorry I couldn't come.
+
+Use it only for plans people make. The weather can't promise anything.
+
+[example] 오늘 비가 안 오기로 했는데 왔어요. (✕) || Rain can't make a plan.
+
+[key] 오늘 비가 안 온다고 했는데 왔어요. || They said it wouldn't rain today, but it did.
+
+## 5. Quiz Answer
 
 Your friend asks, "Where's the cake?" You were supposed to bring it, but you forgot.
 
-[key] **아, 내가 케이크 사 오기로 했는데 깜빡했어. 미안해!** || Oh, I was supposed to bring the cake, but I forgot. Sorry!
+[key] 아, 내가 케이크 사 오기로 했는데 깜빡했어. 미안해! || Oh, I was supposed to bring the cake, but I forgot. Sorry!
 
-**사 오다** + **-기로 했는데** → **사 오기로 했는데**
+사 오다 + -기로 했는데 → 사 오기로 했는데. Then add what happened and say sorry.
 
-Your turn: one plan you didn't keep this week. Say it with **"___기로 했는데 ___."**
+Now try it yourself. Think of one plan you didn't keep this week, and say it with "___기로 했는데 ___."
 
 @amazing_korean_speaking
 
-[book] Real Korean Patterns · Book 1 || 30 everyday patterns like this one, with real-life examples and Korean audio. || See the book || ../book.html
+[book] Real Korean Patterns · Book 1 || -기로 했는데 is one of 30 everyday expressions in my book. Each unit shows you when Koreans really use the expression, with real-life situations, A·B dialogues, the cultural feeling behind it, and audio for the Korean examples and dialogues. || Get the book · $19 || ../book.html

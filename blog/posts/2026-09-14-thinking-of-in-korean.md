@@ -4,150 +4,92 @@ subtitle: "A natural way to talk about plans and intentions."
 category: "Pattern Deep Dive"
 thumb_ko: "-(으)ㄹ 생각이에요"
 hook: "Talk about your plans"
-description: "Learn the natural Korean pattern -(으)ㄹ 생각이에요 for plans and intentions, plus the difference between 생각하고 있어요 and -(으)려고요."
+description: "Learn the natural Korean pattern -(으)ㄹ 생각이에요 for plans and intentions, plus the difference between 생각하고 있어요 and -(으)ㄹ 생각이에요."
 date: "2026-09-14"
 image: "../images/korean-patterns-thinking-of.webp"
-read_time: "5"
+read_time: "4"
 ---
 
-이렇게 말하고 싶다고 해볼게요.
+A friend asks what you're doing this weekend. You're planning to go hiking, but nothing is booked yet.
 
-You want to say:
+[literal] 주말에 등산 가는 것을 생각하고 있어요. || I'm thinking about going hiking this weekend.
 
-“I’m thinking of meeting a friend this weekend.”
+[key] 주말에 등산 갈 생각이에요. || I'm thinking of going hiking this weekend.
 
-[literal] **주말에 친구를 만나는 것을 생각하고 있어요.** || I’m thinking about meeting a friend this weekend.
+The first one is understandable, but it sounds like a word-for-word translation. To share ==a plan you have in mind==, Koreans say the second one.
 
-[key] **주말에 친구를 만날 생각이에요.** || I’m thinking of meeting a friend this weekend.
+## 1. Meaning
 
-첫 번째 문장도 이해할 수 있지만, 현재 마음속에 가지고 있는 계획을 말할 때는 두 번째 문장이 더 자연스러워요.
+Use -(으)ㄹ 생각이에요 to talk about ==a plan or intention you have right now==. It's close to "I'm thinking of…" or "I'm planning to…"
 
-The first sentence is understandable, but the second is more natural when you are simply sharing a plan you have in mind.
+[polite] 올해는 운전면허를 딸 생각이에요. || I'm planning to get my driver's license this year.
 
-## 1. 어떤 뜻이에요? / What it means
+[casual] 나 이번 방학에 제주도 갈 생각이야. || I'm thinking of going to Jeju this vacation.
 
-**-(으)ㄹ 생각이에요**는 지금 마음속에 가지고 있는 계획이나 의도를 말할 때 자주 써요.
+It doesn't mean "maybe." The plan may not be 100% fixed, but it's ==more than just an idea==.
 
-Use **-(으)ㄹ 생각이에요** when you have a plan, intention, or idea in mind.
+## 2. How to Make It
 
-[polite] **이번 주말에는 집에서 쉴 생각이에요.** || I’m thinking of resting at home this weekend.
+Add it to a verb stem. The form changes a little with 받침.
 
-[polite] **내년에는 한국에 갈 생각이에요.** || I’m thinking of going to Korea next year.
+[rule] No 받침 → -ㄹ 생각이에요 || 보다 → 볼 생각이에요 / 배우다 → 배울 생각이에요
 
-[casual] **나 이번 주말엔 그냥 집에서 쉴 생각이야.** || I’m thinking of just staying home this weekend.
+[rule] 받침 → -을 생각이에요 || 읽다 → 읽을 생각이에요 / 찾다 → 찾을 생각이에요
 
-핵심은 단순히 생각하고 있다는 뜻이 아니라, 현재 이런 계획을 가지고 있다는 느낌이에요.
+[rule] ㄹ 받침 → 생각이에요 || 만들다 → 만들 생각이에요 / 놀다 → 놀 생각이에요
 
-The key feeling is:
+[rule] Not doing it → 안 + verb || 안 가다 → 안 갈 생각이에요 / 안 사다 → 안 살 생각이에요
 
-> “This is the plan I currently have in mind.”
+[rule] Casual → 생각이야 || 볼 생각이에요 → 볼 생각이야 / 쉴 생각이에요 → 쉴 생각이야
 
-상황에 따라 영어로는 **I’m thinking of…**, **I’m planning to…**, **I intend to…**처럼 자연스럽게 옮길 수 있어요.
+[polite] 저녁은 집에서 만들어 먹을 생각이에요. || I'm planning to cook dinner at home.
 
-Depending on the situation, it can mean **I’m thinking of…**, **I’m planning to…**, or **I intend to…**.
+[casual] 그 영화 이번 주말에 볼 생각이야. || I'm thinking of watching that movie this weekend.
 
-## 2. 생각하고 있어요 vs. -(으)ㄹ 생각이에요
+## 3. In Conversation
 
-두 표현의 가장 큰 차이는 무엇에 초점을 두는지예요.
+You'll often hear it as an answer when someone asks about your plans.
 
-The difference is mainly in what you are focusing on.
+[dialogue] AFTER GRADUATION || A: 졸업하고 뭐 할 거예요? / B: 일단 한국에서 일을 찾을 생각이에요. || A: What will you do after you graduate? / B: For now, I'm planning to look for a job in Korea.
 
-[compare] 생각하고 있어요 || **요즘 이직을 생각하고 있어요.** || I’m considering changing jobs. || Focus: the thinking or consideration itself.
+[dialogue] WITH A FRIEND || A: 머리 기를 거야? / B: 응, 이번에는 어깨까지 기를 생각이야. || A: Are you growing your hair out? / B: Yeah, this time I'm thinking of growing it to my shoulders.
 
-[compare] -(으)ㄹ 생각이에요 || **요즘 이직할 생각이에요.** || I’m thinking of changing jobs. || Focus: a plan or intention already in your mind.
+[dialogue] WITH FAMILY || A: 이번 설에 집에 올 거야? / B: 아니, 이번에는 그냥 서울에서 쉴 생각이야. || A: Are you coming home for Lunar New Year? / B: No, this time I'm thinking of just resting in Seoul.
 
-계획이 꼭 100% 확정됐다는 뜻은 아니지만, **-(으)ㄹ 생각이에요**는 단순히 고민 중인 아이디어보다 현재 가지고 있는 계획에 더 가까워요.
+[dialogue] WITH A NEIGHBOR || A: 이사 가신다면서요? / B: 네, 내년 봄에 회사 근처로 이사할 생각이에요. || A: I heard you're moving? / B: Yes, I'm planning to move near my office next spring.
 
-The plan does not have to be 100% confirmed, but **-(으)ㄹ 생각이에요** presents it more as your current plan than simply an idea you are considering.
+In each answer, B shares a plan they already have in mind. Words like 일단 (for now) and 이번에는 (this time) make it sound even more natural.
 
-## 3. 실제 대화에서는 이렇게 써요 / In conversation
+## 4. Compare
 
-이 표현은 존댓말과 반말에서 모두 자연스럽게 사용할 수 있어요.
+생각하고 있어요 focuses on the thinking itself. -(으)ㄹ 생각이에요 shares ==the plan you already have==.
 
-The same pattern works in both polite and casual speech.
+[compare] 생각하고 있어요 || 요즘 이사를 생각하고 있어요. || I've been thinking about moving. || You're still considering it.
 
-[dialogue] POLITE || **A: 이번 주말에 뭐 해요?** / **B: 친구를 만날 생각이에요.** || A: What are you doing this weekend? / B: I’m thinking of meeting a friend.
+[compare] -(으)ㄹ 생각이에요 || 내년에 이사할 생각이에요. || I'm planning to move next year. || You have a plan in mind.
 
-[dialogue] CASUAL || **A: 주말에 뭐 할 거야?** / **B: 친구 만날 생각이야.** || A: What are you doing this weekend? / B: I’m thinking of meeting a friend.
+Use it only for ==things a person decides to do==. Schedules and feelings sound strange with it.
 
-친한 사이에서는 **-(으)ㄹ 생각이에요** 대신 **-(으)ㄹ 생각이야**라고 말해요.
+[example] 내일 비행기가 9시에 출발할 생각이에요. (✕) || A plane can't plan anything. It's a schedule.
 
-With close friends, **-(으)ㄹ 생각이에요** becomes **-(으)ㄹ 생각이야**.
+[key] 내일 비행기는 9시에 출발해요. || Tomorrow's flight leaves at 9.
 
-## 4. 어떻게 만들어요? / How to form it
+[example] 내일은 바쁠 생각이에요. (✕) || You can't plan to be busy.
 
-기본 구조는 아래와 같아요.
+[key] 내일은 바쁠 것 같아요. || I think I'll be busy tomorrow.
 
-The basic pattern is:
+## 5. Quiz
 
-> Verb + **-(으)ㄹ 생각이에요**
+Your friend asks, "Are you going to buy that coat?" You've decided to wait for a sale. Fill in the blank with 사다.
 
-[rule] Vowel → -ㄹ 생각이에요 || 가다 → 갈 생각이에요 / 공부하다 → 공부할 생각이에요 / 쉬다 → 쉴 생각이에요
+[example] 아니, 세일할 때 ____. || No, I'm planning to buy it when it's on sale.
 
-[rule] Final consonant → -을 생각이에요 || 먹다 → 먹을 생각이에요 / 찾다 → 찾을 생각이에요 / 읽다 → 읽을 생각이에요
+### Answer
 
-[rule] ㄹ final consonant → 생각이에요 || 만들다 → 만들 생각이에요 / 살다 → 살 생각이에요
+[key] 아니, 세일할 때 살 생각이야. || 사다 has no 받침 → 살 생각이야. You're talking to a friend, so use 이야.
 
-동사 어간이 이미 **ㄹ**로 끝나면 ㄹ을 하나 더 붙이지 않아요.
-
-When the verb stem already ends in **ㄹ**, you do not add another ㄹ.
-
-[key] **이번에는 내가 직접 만들 생각이야.** || I’m thinking of making it myself this time.
-
-## 5. -(으)ㄹ 생각이에요 vs. -(으)려고요
-
-두 표현 모두 앞으로 할 행동을 말할 수 있지만, 느껴지는 초점이 조금 달라요.
-
-Both expressions can describe a future action, but the nuance is slightly different.
-
-[compare] -(으)려고요 || **주말에 친구 만나려고요.** || I’m going to meet a friend this weekend. || More action-oriented: what I intend to do.
-
-[compare] -(으)ㄹ 생각이에요 || **주말에 친구 만날 생각이에요.** || I’m thinking of meeting a friend this weekend. || More plan-focused: what I currently have in mind.
-
-실제 일상에서는 두 표현 모두 자연스럽게 쓸 수 있는 상황도 많아요.
-
-In many everyday situations, both expressions are natural.
-
-## 6. 계획이 확실하지 않을 때만 쓰나요? / Is the plan uncertain?
-
-아니에요.
-
-Not necessarily.
-
-**-(으)ㄹ 생각이에요** 자체가 “아마 할 수도 있어요”라는 뜻은 아니에요.
-
-**-(으)ㄹ 생각이에요** does not automatically mean “maybe.”
-
-[polite] **졸업 후에는 한국에서 일할 생각이에요.** || I’m planning to work in Korea after graduation.
-
-[polite] **아직 확실하지 않지만 한국에 갈 생각이에요.** || I’m not sure yet, but I’m thinking of going to Korea.
-
-두 번째 문장이 불확실하게 들리는 이유는 **-(으)ㄹ 생각이에요** 때문이 아니라 **아직 확실하지 않지만**이라는 표현 때문이에요.
-
-The uncertainty in the second sentence comes from **아직 확실하지 않지만**, not from **-(으)ㄹ 생각이에요** itself.
-
-## 7. 예문을 더 볼까요? / More examples
-
-[polite] **이번 달부터 돈을 좀 모을 생각이에요.** || I’m thinking of starting to save some money this month.
-
-[casual] **나 오늘은 일찍 잘 생각이야.** || I’m planning to go to bed early tonight.
-
-[polite] **휴가 때는 아무것도 안 하고 쉴 생각이에요.** || I’m planning to do nothing and just rest during my vacation.
-
-[casual] **이번에는 혼자 가볼 생각이야.** || I’m thinking of going by myself this time.
-
-## 8. 핵심만 정리하면 / Quick recap
-
-**-(으)ㄹ 생각이에요**  
-→ a plan or intention you currently have in mind
-
-**생각하고 있어요**  
-→ you are considering or thinking about something
-
-**-(으)려고요**  
-→ focuses more on your intention to carry out an action
-
-**-(으)ㄹ 생각이야**  
-→ the casual form used with close friends or people younger than you
+Now try it yourself. Think of one plan you have for next month, and say it with -(으)ㄹ 생각이에요.
 
 @amazing_korean_speaking
+
+[book] Real Korean Patterns · Book 1 || -(으)ㄹ 생각이에요 is one of 30 everyday expressions in my book. Each unit shows you when Koreans really use the expression, with real-life situations, A·B dialogues, the cultural feeling behind it, and audio for the Korean examples and dialogues. || Get the book · $19 || ../book.html

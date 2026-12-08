@@ -6,123 +6,93 @@ category: "Pattern Deep Dive"
 thumb_ko: "-(으)ㄴ/는 것 같아요"
 hook: "Say 'I think' softly"
 date: "2026-10-21"
-read_time: "5"
+read_time: "4"
 image: "../images/korean-patterns-i-think.webp"
 ---
 
-친구랑 카페에 갔는데 밖에서 사람들이 우산을 쓰고 지나가요. 창밖을 보면서 친구에게 어떻게 말할까요?
+You open the fridge. The milk smells a little strange. Your roommate asks if it's OK.
 
-You're in a café with a friend. Outside, people are walking by with umbrellas. What would you say to your friend in Korean?
+[literal] 이 우유 상했어요. || This milk has gone bad.
 
-[literal] **지금 비가 와요.** || It's raining now.
+[key] 이 우유 상한 것 같아요. || I think this milk has gone bad.
 
-[key] **지금 비가 오는 것 같아요.** || It looks like it's raining now.
+The first one sounds 100% sure. The second one is ==a guess from what you notice==.
 
-첫 번째는 **확실히 알 때** 하는 말이에요. 두 번째는 우산을 보고 **짐작해서** 하는 말이에요. 한국 사람들은 두 번째처럼 말하는 경우가 정말 많아요. 오늘은 이 표현을 연습해 볼게요.
+## 1. Meaning
 
-The first one sounds like you know it for sure. The second one is a guess based on what you see. Koreans say things the second way very often.
+Use -(으)ㄴ/는 것 같아요 in two ways: to ==guess from what you see or hear==, and to share your opinion softly.
 
-## 1. 어떤 느낌이에요? / What it means
+[polite] 밖에 바람이 많이 부는 것 같아요. 창문이 계속 흔들려요. || I think it's really windy outside. The windows keep shaking.
 
-**-(으)ㄴ/는 것 같아요**는 크게 두 가지 상황에서 써요.
+[casual] 이 바지 나한테 좀 긴 것 같아. || I think these pants are a little long for me.
 
-We use **-(으)ㄴ/는 것 같아요** in two main situations.
+The second use matters a lot. In Korean, a direct opinion can sound strong. People add 것 같아요 ==to sound softer==, even when they're quite sure.
 
-**1) 보고 듣고 짐작할 때 / When you guess from what you see or hear**
+## 2. How to Make It
 
-[polite] **옆집에 누가 이사 온 것 같아요. 아까 큰 트럭이 있었어요.** || I think someone moved in next door. There was a big truck earlier.
+Check the word type and the time, then add 것 같아요.
 
-[casual] **민수 지금 자는 것 같아. 전화를 안 받아.** || I think Minsu is sleeping. He's not answering his phone.
+[rule] Verb, now → -는 것 같아요 || 기다리다 → 기다리는 것 같아요 / 울다 → 우는 것 같아요
 
-**2) 내 생각을 부드럽게 말할 때 / When you share your opinion softly**
+[rule] Verb, past → -(으)ㄴ 것 같아요 || 도착하다 → 도착한 것 같아요 / 닫다 → 닫은 것 같아요
 
-[polite] **이 색이 더 잘 어울리는 것 같아요.** || I think this color looks better on you.
+[rule] Adjective → -(으)ㄴ 것 같아요 || 싸다 → 싼 것 같아요 / 좁다 → 좁은 것 같아요
 
-[polite] **오늘은 집에서 쉬는 게 좋은 것 같아요.** || I think it's better to rest at home today.
+[rule] 있다 / 없다 → -는 것 같아요 || 재미있다 → 재미있는 것 같아요 / 맛없다 → 맛없는 것 같아요
 
-두 번째 쓰임이 특히 중요해요. 한국어에서는 내 의견을 너무 단정적으로 말하면 강하게 들릴 수 있어요. 그래서 확실히 알아도 **"~것 같아요"**를 붙여서 말을 부드럽게 만들어요.
+[rule] Casual → 것 같아 || 싼 것 같아요 → 싼 것 같아 / 온 것 같아요 → 온 것 같아
 
-The second use is very important. In Korean, stating your opinion too directly can sound strong. So people often add **것 같아요** even when they're quite sure, just to sound softer.
+Words with 있다/없다 use -는, even though they're adjectives. ==This is the part learners mix up most.==
 
-## 2. 문장은 어떻게 만들어요? / How to make a sentence
+[polite] 택배가 벌써 도착한 것 같아요. || I think the package already arrived.
 
-동사인지 형용사인지, 그리고 지금 일인지 지난 일인지에 따라 모양이 달라져요.
+[casual] 이 식당 생각보다 싼 것 같아. || I think this restaurant is cheaper than I thought.
 
-The form changes depending on whether you use a verb or an adjective, and whether it's about now or the past.
+## 3. In Conversation
 
-[rule] 동사 · 지금 → -는 것 같아요 || 오다 → 오는 것 같아요 / 먹다 → 먹는 것 같아요 / 좋아하다 → 좋아하는 것 같아요
+You'll hear it all the time, especially when someone asks for your opinion.
 
-[rule] 동사 · 지난 일 → -(으)ㄴ 것 같아요 || 가다 → 간 것 같아요 / 먹다 → 먹은 것 같아요 / 끝나다 → 끝난 것 같아요
+[dialogue] SHOPPING || A: 이 원피스 어때요? / B: 예쁜데 색이 좀 어두운 것 같아요. || A: How's this dress? / B: It's pretty, but I think the color is a little dark.
 
-[rule] 형용사 · 지금 → -(으)ㄴ 것 같아요 || 비싸다 → 비싼 것 같아요 / 작다 → 작은 것 같아요 / 피곤하다 → 피곤한 것 같아요
+[dialogue] WITH A ROOMMATE || A: 왜 이렇게 조용해? / B: 옆집 사람들 여행 간 것 같아. || A: Why is it so quiet? / B: I think the people next door went on a trip.
 
-[rule] 있다 / 없다 → -는 것 같아요 || 맛있다 → 맛있는 것 같아요 / 재미없다 → 재미없는 것 같아요
+[dialogue] AT A RESTAURANT || A: 국물 맛 괜찮아요? / B: 음, 조금 싱거운 것 같아요. || A: How's the soup? / B: Hmm, I think it's a little bland.
 
-**맛있다, 재미있다** 같은 **있다/없다** 단어는 형용사지만 **-는**을 써요. 많이 틀리는 부분이니까 꼭 기억해 두세요.
+[dialogue] ON THE PHONE || A: 목소리가 잘 안 들려. / B: 여기 지하라서 신호가 약한 것 같아. || A: I can't hear you well. / B: I'm underground, so I think the signal is weak.
 
-Words with **있다/없다**, like **맛있다** and **재미있다**, use **-는** even though they're adjectives. Many learners get this wrong, so keep it in mind.
+In the first and third, B gives an opinion. Saying just 어두워요 or 싱거워요 would sound blunt. ==것 같아요 keeps it polite.==
 
-친한 친구에게는 **-(으)ㄴ/는 것 같아**로 말하면 돼요.
+## 4. Compare
 
-With close friends, just drop **요** and say **-(으)ㄴ/는 것 같아**.
+A direct sentence states your opinion as a fact. 것 같아요 ==softens it==.
 
-[casual] **이 신발 좀 작은 것 같아.** || I think these shoes are a little small.
+[compare] Direct || 이 영화 재미없어요. || This movie is boring. || Sounds blunt.
 
-## 3. 실제 대화에서는요? / How it sounds in conversation
+[compare] -(으)ㄴ/는 것 같아요 || 이 영화 좀 재미없는 것 같아요. || I think this movie is a little boring. || Sounds softer.
 
-이 표현은 일상 대화에서 정말 자주 들려요. 특히 의견을 물어볼 때 대답으로 많이 나와요.
+But don't add it to clear facts. It sounds like you don't know your own life.
 
-You'll hear this all the time in daily conversation, especially when someone asks for your opinion.
+[example] 제 고향은 부산인 것 같아요. (✕) || "I think my hometown is Busan." You know this.
 
-[dialogue] CASUAL || **A: 이 가방 어때? 살까 말까 고민 중이야.** / **B: 예쁜데 좀 무거운 것 같아.** || A: What do you think of this bag? I can't decide if I should buy it. / B: It's pretty, but I think it's a little heavy.
+[key] 제 고향은 부산이에요. || My hometown is Busan.
 
-[dialogue] POLITE || **A: 지수 씨 오늘 기분 안 좋아 보이지 않아요?** / **B: 네, 무슨 일이 있는 것 같아요. 아까부터 말이 없어요.** || A: Doesn't Jisu look upset today? / B: Yeah, I think something happened. She's been quiet since earlier.
+Using it too much for your own feelings can sound unsure. When you know how you feel, ==just say it==.
 
-[dialogue] POLITE || **A: 길이 많이 막히네요.** / **B: 앞에서 사고가 난 것 같아요.** || A: The traffic is really bad. / B: I think there was an accident up ahead.
+[example] 오늘 생일이라서 정말 기쁜 것 같아요. (△) || Sounds like you're not sure how you feel.
 
-첫 번째 대화를 보세요. "무거워"라고 말하면 조금 딱 잘라 말하는 느낌이에요. "무거운 것 같아"라고 하면 친구의 선택을 존중하면서 내 생각을 말하는 느낌이 돼요.
+[key] 오늘 생일이라서 정말 기뻐요. || It's my birthday today, so I'm really happy.
 
-Look at the first dialogue. Saying 무거워 sounds a bit blunt. 무거운 것 같아 shares your opinion while still respecting your friend's choice.
+## 5. Quiz
 
-## 4. 이럴 때는 어색해요 / When it doesn't fit
+You touch your friend's forehead, and it feels hot. Fill in the blank with 있다.
 
-**1) 내 기분이나 몸 상태를 말할 때 / When you talk about your own feelings**
+[example] 너 열이 ____. 병원 가 봐. || I think you have a fever. Go see a doctor.
 
-요즘 한국 사람들도 "배고픈 것 같아요", "좋은 것 같아요"처럼 자기 기분에 이 표현을 많이 써요. 하지만 너무 자주 쓰면 내 마음인데도 확신이 없는 사람처럼 들릴 수 있어요. 확실한 내 기분은 그냥 말하는 게 더 자연스러워요.
+### Answer
 
-Many Koreans now use this pattern for their own feelings, too. But if you use it too much, you can sound unsure about your own feelings. When you know how you feel, just say it.
+[key] 너 열이 있는 것 같아. 병원 가 봐. || 있다 takes -는 → 있는 것 같아. You're talking to a friend, so drop 요.
 
-[example] **선물 받아서 정말 행복한 것 같아요. (△)** || This sounds like you're not sure if you're happy.
-
-[key] **선물 받아서 정말 행복해요.** || I'm so happy I got a present.
-
-**2) 확실한 사실을 말할 때 / When it's a clear fact**
-
-내가 확실히 아는 사실에 붙이면 이상하게 들려요.
-
-Adding it to a fact you clearly know sounds strange.
-
-[example] **제 이름은 하니인 것 같아요. (✕)** || "I think my name is Hani." You know your own name.
-
-[key] **제 이름은 하니예요.** || My name is Hani.
-
-## 5. 직접 연습해 봐요 / Try it yourself
-
-괄호 안의 단어를 **-(으)ㄴ/는 것 같아요**로 바꿔 보세요. 정답을 보기 전에 소리 내어 말해 보세요!
-
-Change the words in brackets into **-(으)ㄴ/는 것 같아요**. Say your answers out loud before checking.
-
-1. 이 식당 음식이 좀 ________. **(짜다)**
-2. 동생이 벌써 집에 ________. **(오다, 지난 일)**
-3. 이 드라마 진짜 ________. **(재미있다)**
-
-> **Answers:** 1. 짠 것 같아요. / 2. 온 것 같아요. / 3. 재미있는 것 같아요.
-
-마지막으로, 요즘 내가 쓰는 물건 하나를 골라서 내 생각을 부드럽게 말해 보세요.
-
-Finally, pick one thing you use these days and share your opinion about it softly.
-
-[key] **제 휴대폰은 좀 ________ 것 같아요.** || I think my phone is a little ________.
+Now try it yourself. Pick one thing you used today, and share your opinion about it softly with 것 같아요.
 
 @amazing_korean_speaking
 

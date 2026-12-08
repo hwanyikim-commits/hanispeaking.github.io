@@ -52,7 +52,7 @@ function groupRuns(article,selector,wrapperClass){const nodes=[...article.childr
     const promo=document.createElement('aside');
     promo.className='always-book';
     promo.innerHTML='<div><div class="tag">REAL KOREAN PATTERNS · BOOK 1</div><h2>Ready to Speak More Natural Korean?</h2><p>30 everyday Korean patterns, real-life examples, and audio practice.</p></div><a href="../book.html?v=20261011a">Explore the Book →</a>';
-    article.appendChild(promo);
+    if(!article.querySelector('.book-card')) article.appendChild(promo);
     const comments=document.createElement('section');
     comments.className='comments';
     comments.innerHTML='<h2>궁금한 점이 있나요?</h2><p>한국어 표현이 헷갈리거나 예문을 확인하고 싶다면 댓글로 남겨주세요.</p><p class="en">Have a question about this expression? Leave a comment below.</p><div class="comment-note">댓글 작성에는 GitHub 로그인이 필요해요 · Sign in with GitHub to comment.</div>';

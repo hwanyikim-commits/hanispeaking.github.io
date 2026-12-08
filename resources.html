@@ -15,6 +15,7 @@
 <meta name="description" content="Free Korean learning resources from Hani, Korean: mini guides, PDFs, and challenges.">
 <link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
 <style>
+  @font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap}
   :root{--cream:#FAF4E7;--white:#fff;--gray:#F6F4F0;--brown:#4A3520;--ink:#2B2622;--muted:#6B6151;--faint:#8A8172;--amber:#EBAE4A;--amber-dk:#C68A2E;--amber-lt:#F5C877;--terra:#C0512F;--line:#E7D8BE;--card-line:#E3DBCC;--link:#9A6416}
   *{box-sizing:border-box;min-width:0}
   body{margin:0;font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -47,7 +48,9 @@
   .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
   .card{display:flex;flex-direction:column;border:1px solid var(--card-line);border-radius:18px;padding:28px;background:var(--white);color:var(--ink);transition:border-color .15s}
   .card:hover{border-color:var(--amber);color:var(--ink)}
-  .chip{align-self:flex-start;background:var(--gray);color:var(--muted);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .chip{display:inline-block;align-self:flex-start;background:#2E6B52;color:#fff;font-family:'GmarketSans','Pretendard',sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;line-height:1;text-transform:uppercase;padding:8px 11px 7px;border-radius:4px}
+  .feat-top{display:flex;align-items:center;gap:12px}
+  .new-t{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--terra)}
   .card h3{font-size:19px;line-height:1.35;font-weight:800;margin-top:16px}
   .card p{font-size:15px;line-height:1.6;color:var(--muted);margin-top:8px}
   .card .go{margin-top:auto;padding-top:18px}
@@ -111,7 +114,7 @@
 <section class="resources"><div class="wrap">
     <!-- 1. 최신 자료 1개 -->
     <a class="feat" href="https://hanikorean.com/nunchi.html">
-      <div><span class="new">New</span><span class="kind">Mini guide</span></div>
+      <div class="feat-top"><span class="chip">Mini guide</span><span class="new-t">New</span></div>
       <h3>Learn Nunchi Through Real Korean</h3>
       <p>Understand 눈치 and practice 4 natural Korean patterns with 3 conversations and a quick quiz.</p>
       <span class="go">Read the guide →</span>

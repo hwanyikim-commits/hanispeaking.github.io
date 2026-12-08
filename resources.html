@@ -15,7 +15,6 @@
 <meta name="description" content="Free Korean learning resources from Hani, Korean: mini guides, PDFs, and challenges.">
 <link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
 <style>
-  @font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap}
   :root{--cream:#FAF4E7;--white:#fff;--gray:#F6F4F0;--brown:#4A3520;--ink:#2B2622;--muted:#6B6151;--faint:#8A8172;--amber:#EBAE4A;--amber-dk:#C68A2E;--amber-lt:#F5C877;--terra:#C0512F;--line:#E7D8BE;--card-line:#E3DBCC;--link:#9A6416}
   *{box-sizing:border-box;min-width:0}
   body{margin:0;font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -26,6 +25,16 @@
   .btn{display:inline-block;padding:17px 36px;border-radius:999px;background:var(--amber);color:#3A2C10;font-size:17px;font-weight:800;box-shadow:0 14px 30px -12px rgba(214,150,50,.85);transition:transform .15s}
   .btn:hover{color:#3A2C10;transform:translateY(-2px)}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  /* Nav (블로그와 같은 형식) */
+  .site-nav{background:#FAF4E7;border-bottom:1px solid #E7D8BE;padding:0 24px}
+  .site-nav .nav-inner{max-width:1120px;height:76px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+  .site-nav .brand{font-size:21px;font-weight:800;letter-spacing:-.02em;color:#241D18}
+  .site-nav .nav-links{display:flex;gap:30px;align-items:center;font-size:15px}
+  .site-nav .nav-links a{color:#4B443D;padding:28px 0 24px;border-bottom:2px solid transparent}
+  .site-nav .nav-links a.active{color:#B9761E;font-weight:800;border-color:#D9942F}
+  @media(max-width:860px){.site-nav .nav-inner{height:auto;padding:18px 0;align-items:flex-start}.site-nav .nav-links{gap:16px;flex-wrap:wrap;justify-content:flex-end}.site-nav .nav-links a{padding:4px 0}}
+  @media(max-width:620px){.site-nav{padding:0 18px}.site-nav .nav-inner{display:block}.site-nav .brand{display:block;margin-bottom:14px}.site-nav .nav-links{justify-content:flex-start;font-size:14px;gap:14px 18px}}
 
   /* Hero */
   .hero{background:#fff;border-bottom:1px solid #EFE9E0;text-align:center;padding:72px 0 56px}
@@ -48,9 +57,7 @@
   .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
   .card{display:flex;flex-direction:column;border:1px solid var(--card-line);border-radius:18px;padding:28px;background:var(--white);color:var(--ink);transition:border-color .15s}
   .card:hover{border-color:var(--amber);color:var(--ink)}
-  .chip{display:inline-block;align-self:flex-start;background:#2E6B52;color:#fff;font-family:'GmarketSans','Pretendard',sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;line-height:1;text-transform:uppercase;padding:8px 11px 7px;border-radius:4px}
-  .feat-top{display:flex;align-items:center;gap:12px}
-  .new-t{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--terra)}
+  .chip{align-self:flex-start;background:var(--gray);color:var(--muted);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
   .card h3{font-size:19px;line-height:1.35;font-weight:800;margin-top:16px}
   .card p{font-size:15px;line-height:1.6;color:var(--muted);margin-top:8px}
   .card .go{margin-top:auto;padding-top:18px}
@@ -92,15 +99,15 @@
 </style>
 </head>
 <body>
-<nav style="background:#FAF4E7; padding:22px 24px; border-bottom:1px solid #E7D8BE;">
-  <div style="max-width:1120px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; gap:25px; flex-wrap:wrap;">
-    <a href="https://hanikorean.com/" style="font-size:20px; font-weight:800; color:#2B2622;">Hani, Korean</a>
-    <div style="display:flex; gap:20px; align-items:center; flex-wrap:wrap;">
-      <a href="https://hanikorean.com/" style="color:#4F4740;">Home</a>
-      <a href="https://hanikorean.com/resources.html" style="color:#4F4740;font-weight:700;">Free Resources</a>
-      <a href="https://hanikorean.com/blog/" style="color:#4F4740;">Blog</a>
-      <a href="https://hanikorean.com/book.html?v=20261011a" style="color:#4F4740;">Book</a>
-      <a href="https://hanikorean.com/lessons.html" style="color:#4F4740;">Lessons</a>
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="https://hanikorean.com/">Hani, Korean</a>
+    <div class="nav-links">
+      <a href="https://hanikorean.com/">Home</a>
+      <a class="active" href="https://hanikorean.com/resources.html">Free Resources</a>
+      <a href="https://hanikorean.com/blog/">Blog</a>
+      <a href="https://hanikorean.com/book.html?v=20261011a">Book</a>
+      <a href="https://hanikorean.com/lessons.html">Lessons</a>
     </div>
   </div>
 </nav>
@@ -114,7 +121,7 @@
 <section class="resources"><div class="wrap">
     <!-- 1. 최신 자료 1개 -->
     <a class="feat" href="https://hanikorean.com/nunchi.html">
-      <div class="feat-top"><span class="chip">Mini guide</span><span class="new-t">New</span></div>
+      <div><span class="new">New</span><span class="kind">Mini guide</span></div>
       <h3>Learn Nunchi Through Real Korean</h3>
       <p>Understand 눈치 and practice 4 natural Korean patterns with 3 conversations and a quick quiz.</p>
       <span class="go">Read the guide →</span>

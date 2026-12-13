@@ -84,11 +84,11 @@ Don't use it for facts you already know about yourself.
 
 ## 5. Quiz Answer
 
-Your neighbor's car has been gone all week. What's your guess?
+You call your friend. She doesn't pick up, then texts you: "미안, 이따 전화할게!" What do you think?
 
-[key] 여행 갔나 봐요. || They must have gone on a trip.
+[key] 바쁜가 봐. || She must be busy.
 
-가다 → past 갔- + 나 봐요 → 갔나 봐요. The car is gone, so you guess what happened.
+바쁘다 is an adjective, so it takes -(으)ㄴ가 봐: 바쁘다 → 바쁜가 봐. She didn't answer and said she'd call later, so you guess she's busy.
 
 Now try it yourself. Think of one thing you noticed today, and make a guess with -나 봐요.
 

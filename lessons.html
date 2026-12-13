@@ -269,6 +269,104 @@
 @media(max-width:700px){.who-grid{grid-template-columns:1fr}.trial-banner{flex-direction:column;align-items:stretch;padding:28px 24px;margin-bottom:38px}.trial-action{align-items:stretch}.trial-action .btn{max-width:none;width:100%}.trial-action span{text-align:center}.lesson-price-grid{grid-template-columns:1fr;gap:14px}.lesson-price{min-height:0;padding:25px 26px}.lesson-price .plan{font-size:19px}.lesson-price .usd{font-size:34px}.regular-plan-label h3{font-size:23px}}
 @media(max-width:450px){.lesson-price-grid{grid-template-columns:1fr}.lesson-price{display:flex;flex-direction:column;gap:8px}.lesson-price .plan,.lesson-price .duration,.lesson-price .usd,.lesson-price .krw,.lesson-price .coaching{grid-column:auto;grid-row:auto;text-align:left}.lesson-price .coaching{margin-top:13px}}
 
+
+/* Signature method + inside a real lesson (2026-12) */
+#signature-method{background:var(--gray)}
+#signature-method{background:#fff}
+.track{list-style:none;margin:64px auto 0;padding:0;max-width:1120px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;position:relative}
+.track::before{content:"";position:absolute;left:10%;right:10%;top:44px;height:6px;border-radius:6px;background:linear-gradient(90deg,#FFE7B8,#FFB020 70%,#F2900A)}
+.tr{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center}
+.dot{width:88px;height:88px;border-radius:50%;background:#fff;border:5px solid #FFD584;display:flex;align-items:center;justify-content:center;color:#E8890C;position:relative;z-index:1;box-shadow:0 12px 26px -16px rgba(242,144,10,.6)}
+.dot svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tr2 .dot,.tr3 .dot,.tr4 .dot{border-color:#FFB020}
+.tr5 .dot{background:linear-gradient(150deg,#FFB020,#F2900A);border-color:#fff;color:#fff;box-shadow:0 0 0 5px #F2900A,0 18px 34px -14px rgba(242,144,10,.9)}
+.stepno{margin-top:20px;font-size:12px;font-weight:800;letter-spacing:.14em;color:#C9A36A}
+.tr h3{font-size:19px;font-weight:900;letter-spacing:.01em;margin:6px 0 6px;line-height:1.25}
+.tr p{font-size:15px;line-height:1.5;color:var(--muted);max-width:200px}
+.tr5 h3{color:#E07A0B}
+.track-groups{max-width:1120px;margin:30px auto 0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.track-groups span{text-align:center;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:10px 0;border-radius:999px;background:#FFF6E6;color:#B9761E}
+.track-groups .g2{grid-column:2/5}
+.track-groups .g3{background:#F2900A;color:#fff}
+@media(max-width:800px){.track{grid-template-columns:1fr;gap:26px;max-width:420px;margin-top:44px}.track::before{left:34px;right:auto;top:30px;bottom:30px;width:5px;height:auto;background:linear-gradient(180deg,#FFE7B8,#FFB020 70%,#F2900A)}.tr{display:grid;grid-template-columns:72px 1fr;column-gap:16px;text-align:left;align-items:center}.dot{width:72px;height:72px;grid-row:1/4;border-width:4px}.dot svg{width:28px;height:28px}.stepno{margin:0}.tr h3{margin:2px 0}.tr p{max-width:none}.track-groups{display:none}}
+.h2x{font-size:46px;font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:12px}
+#inside-lesson .btn-or{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(150deg,var(--or2),var(--or));color:#fff;font-weight:800;font-size:16px;padding:15px 26px;border-radius:999px;box-shadow:0 14px 28px -14px rgba(242,144,10,.9)}
+.btn-line{display:inline-flex;align-items:center;gap:8px;color:var(--or-dk);font-weight:800;font-size:16px;padding:15px 8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#FFF1D6;color:var(--or-dk);padding:7px 12px;border-radius:999px}
+.chip.solid{background:var(--or);color:#fff}
+/* paper */
+.paper{border-radius:8px;background:#fff;box-shadow:0 2px 0 #F1E4CC,0 30px 50px -28px rgba(110,70,10,.5);overflow:hidden}
+.paper img{display:block;width:100%}
+/* laptop */
+.laptop{position:relative}
+.laptop .scr{background:#1E1B18;border-radius:16px 16px 0 0;padding:12px 12px 14px;box-shadow:0 30px 60px -30px rgba(40,25,5,.6)}
+.laptop .scr .in{border-radius:6px;overflow:hidden;aspect-ratio:16/10;background:#000;position:relative}
+.laptop .scr img{width:100%;height:100%;object-fit:cover;object-position:60% center;display:block}
+.laptop .base{height:16px;margin:0 -6%;background:linear-gradient(#E9E4DC,#CFC8BC);border-radius:0 0 14px 14px;position:relative}
+.laptop .base::before{content:"";position:absolute;left:42%;right:42%;top:0;height:6px;background:#BDB5A8;border-radius:0 0 8px 8px}
+.rec{position:absolute;right:10px;top:10px;display:flex;align-items:center;gap:6px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:700;padding:5px 9px;border-radius:6px}
+.rec::before{content:"";width:7px;height:7px;border-radius:50%;background:#FF4D3D}
+/* notes window */
+.win{background:#fff;border-radius:14px;box-shadow:0 30px 60px -28px rgba(60,40,10,.55),0 0 0 1px #F0E6D6;overflow:hidden;text-align:left}
+.win-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;background:#F7F4EF;border-bottom:1px solid #EEE7DC}
+.win-bar i{width:10px;height:10px;border-radius:50%;background:#E3DCD0}.win-bar i:nth-child(1){background:#FF6159}.win-bar i:nth-child(2){background:#FFBD2E}.win-bar i:nth-child(3){background:#28C941}
+.win-bar span{margin-left:10px;font-size:12px;font-weight:600;color:#8A8172}
+.win-body{padding:20px 20px 18px}
+.nt-title{font-size:17px;font-weight:800;margin-bottom:14px}
+.corr{border:1px solid #F1E8DA;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.corr .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px}
+.corr s{color:#B6AC9D;text-decoration-color:#E0603A}
+.corr b{color:var(--ink);background:#FFE9BF;padding:1px 6px;border-radius:5px}
+.corr .ar{color:var(--or);font-weight:900}
+.corr .why{font-size:12.5px;color:var(--faint);margin-top:6px;line-height:1.5}
+.ex-tag{font-size:11px;font-weight:700;color:#B6AC9D;margin-left:auto}
+
+/* ===== OPTION 2: composed scene ===== */
+#o2{background:#FFFBF3}
+.o2{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}
+.o2-list{display:grid;gap:12px;margin:30px 0 30px}
+.o2-item{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 10px 24px -18px rgba(110,70,10,.5)}
+.o2-item .ic{flex:none;width:42px;height:42px;border-radius:12px;background:#FFF1D6;display:flex;align-items:center;justify-content:center;font-size:20px}
+.o2-item b{display:block;font-size:16px}.o2-item span{font-size:14px;color:var(--muted)}
+.o2-item .chip{margin-left:auto}
+.stage{position:relative;height:560px;border-radius:32px;background:radial-gradient(120% 90% at 80% 10%,#FFD27A 0%,#FFB020 45%,#F2900A 100%)}
+.stage::after{content:"";position:absolute;inset:0;border-radius:32px;background:radial-gradient(circle at 20% 90%,rgba(255,255,255,.35),transparent 40%)}
+.stage .paper{position:absolute;width:34%;left:5%;top:9%;transform:rotate(-7deg);z-index:1}
+.stage .laptop{position:absolute;width:66%;left:24%;top:20%;z-index:2}
+.stage .win{position:absolute;width:50%;right:-2%;bottom:-6%;z-index:3}.stage .win .corr .row{flex-wrap:nowrap;font-size:13.5px;white-space:nowrap}.stage .win .win-body{padding:16px}
+.tag{position:absolute;z-index:4;background:#fff;color:var(--ink);font-size:13px;font-weight:800;padding:9px 14px;border-radius:12px;box-shadow:0 12px 24px -12px rgba(80,40,0,.5);display:flex;gap:8px;align-items:center}
+.tag i{font-style:normal;color:var(--or-dk)}
+.t1{left:3%;top:4%}.t2{right:4%;top:12%}.t3{left:20%;bottom:9%}
+@media(max-width:860px){.o2{grid-template-columns:1fr;gap:34px} .stage{height:auto;aspect-ratio:1/1.15}.stage .win{width:78%;right:-4%;bottom:-4%}.stage .win .corr:nth-child(n+4){display:none}.stage .laptop{width:88%;left:6%;top:16%}.stage .paper{width:40%;top:5%}.tag{font-size:11px;padding:7px 10px}.t3{display:none} .o2-item .chip{display:none}}
+
+/* ===== 2026-12 bright theme ===== */
+#inside-lesson{--or:#F2900A;--or2:#FFB020;--or-dk:#E07A0B;background:#FFFBF3;overflow:hidden}
+#inside-lesson .h2x{font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.15;margin-top:12px}
+.eyebrow{color:#E07A0B}
+.btn{background:linear-gradient(150deg,#FFB020,#F2900A);color:#fff;box-shadow:0 14px 28px -14px rgba(242,144,10,.9)}
+.btn:hover{color:#fff;box-shadow:0 18px 34px -14px rgba(242,144,10,1)}
+.btn-outline{background:#fff;border:2px solid #FFB020;color:#E07A0B;box-shadow:none}
+.btn-outline:hover{color:#E07A0B;box-shadow:none}
+#lesson-hero{background:radial-gradient(90% 120% at 50% 0%,#FFF1D6 0%,#FFF8EC 45%,#FFFFFF 100%)}
+#lesson-hero h1 em{color:#F2900A}
+.lesson-fastfacts span{background:#fff;border:1px solid #FFE2A8;color:#8A5A12}
+.lesson-section.alt{background:#FFFBF3}
+.lesson-card,.lesson-level,.lesson-detail,.lesson-price{border:1px solid #F6E7CC;border-radius:22px;box-shadow:0 18px 36px -30px rgba(200,120,10,.55)}
+.lesson-level .level-chip{background:#FFF1D6;color:#E07A0B}
+.lesson-level .daily-inner{background:#FFF6E4}
+.trial-banner{background:linear-gradient(120deg,#FFF1D6,#FFE2A8);border:none}
+.trial-label,.regular-plan-label span{color:#E07A0B}
+.lesson-price.highlight{border:2px solid #FFB020;background:#FFFCF5}
+.lesson-price .coaching{color:#E07A0B}
+.lesson-contact{background:linear-gradient(150deg,#FFB020,#F2900A)}
+.lesson-contact .eyebrow{color:#fff!important;opacity:.9}
+.lesson-contact h2{color:#fff}
+.lesson-contact p,.lesson-contact .inquiry-box li{color:#FFF6E6}
+.lesson-contact .contact-actions .btn{background:#fff;color:#E07A0B;box-shadow:0 14px 28px -14px rgba(120,60,0,.6)}
+.lesson-contact .contact-actions .btn.secondary{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.8)}
+.lesson-contact .contact-actions .btn.secondary:hover{background:rgba(255,255,255,.12)}
+.lesson-contact .inquiry-box{border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.08)}
+.lesson-contact .disclaimer{color:#FFEBC7}
 </style>
 <style>
 /* Nav (블로그와 같은 형식) */
@@ -304,7 +402,7 @@
     <p class="lead">You already know some Korean. Now let's make it yours with personalized speaking, writing, and everyday practice.</p>
     <div class="lesson-hero-cta">
       <a class="btn" href="https://ig.me/m/amazing_korean_speaking" target="_blank" rel="noopener noreferrer" aria-label="Ask Hani about Korean lessons by Instagram direct message">💬 Ask Hani on Instagram</a>
-      <a class="btn btn-outline" href="#lesson-levels">Explore Classes ↓</a>
+      <a class="btn btn-outline" href="#signature-method">See how lessons work ↓</a>
     </div>
     <div class="lesson-fastfacts"><span>1:1 live online</span><span>Beginner → Advanced</span><span>50-minute lessons</span><span>Flexible scheduling</span></div>
     <p class="lesson-hero-note">New to my classes? A 25-minute trial lesson is available.</p>
@@ -327,23 +425,31 @@
   </div>
 </section>
 
-<section class="lesson-section alt" id="class-principles">
+<section class="lesson-section" id="signature-method">
   <div class="wrap">
     <div class="lesson-center">
-      <span class="eyebrow">My teaching approach</span>
-      <h2>Learn by actually using Korean</h2>
-      <p>Instead of following the same textbook for everyone, I build each class around you and the Korean you want to use.</p>
+      <span class="eyebrow">Hani's signature method</span>
+      <h2>The 5-Step Speaking Method</h2>
+      <p>From understanding an expression to saying it naturally, with daily practice and detailed feedback.</p>
     </div>
-    <div class="lesson-grid">
-      <article class="lesson-card lesson-value"><div class="value-icon">🗣</div><div class="value-copy"><h3>Conversation-based learning</h3><p>Speak and write about real situations using personalized materials prepared for each lesson, with detailed 1:1 feedback.</p></div></article>
-      <article class="lesson-card lesson-value"><div class="value-icon">🔁</div><div class="value-copy"><h3>Consistency over cramming</h3><p>Short, regular practice tasks—up to 30 minutes a day—help Korean stay with you between lessons.</p></div></article>
-      <article class="lesson-card lesson-value"><div class="value-icon">🧠</div><div class="value-copy"><h3>Core grammar and patterns</h3><p>Build essential grammar and expressions step by step, then make your own sentences with them.</p></div></article>
-      <article class="lesson-card lesson-value"><div class="value-icon">✍️</div><div class="value-copy"><h3>Learn through writing and speaking</h3><p>Turn what you've learned into language you can use, until forming Korean sentences feels more familiar.</p></div></article>
-    </div>
+    <ol class="track"><li class="tr tr1"><div class="dot"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></div><span class="stepno">STEP 1</span><h3>UNDERSTAND</h3><p>Meaning and when to use it</p></li><li class="tr tr2"><div class="dot"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><span class="stepno">STEP 2</span><h3>WRITE</h3><p>Your own sentences</p></li><li class="tr tr3"><div class="dot"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="7" rx="2"/><rect x="17" y="14" width="5" height="7" rx="2"/></svg></div><span class="stepno">STEP 3</span><h3>LISTEN &amp; REPEAT</h3><p>Natural sound and rhythm</p></li><li class="tr tr4"><div class="dot"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/></svg></div><span class="stepno">STEP 4</span><h3>MAKE IT YOURS</h3><p>Fit it to your life</p></li><li class="tr tr5"><div class="dot"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></div><span class="stepno">STEP 5</span><h3>SPEAK</h3><p>Say it, get detailed feedback</p></li></ol>
+    <div class="track-groups"><span class="g1">In class</span><span class="g2">Daily practice</span><span class="g3">1:1 feedback</span></div>
   </div>
 </section>
 
-<section class="lesson-section" id="lesson-levels">
+<section class="lesson-section" id="inside-lesson"><div class="wrap"><div class="o2">
+<div><span class="eyebrow">Inside a real lesson</span><h2 class="h2x">Everything you get, in one lesson</h2>
+<div class="o2-list"><div class="o2-item"><div class="ic">📄</div><div><b>Your own lesson sheet</b><span>Made for your level and life</span></div><span class="chip">Step 1–4</span></div>
+<div class="o2-item"><div class="ic">🎥</div><div><b>Live 1:1 class</b><span>50 minutes of speaking with me</span></div><span class="chip">Step 5</span></div>
+<div class="o2-item"><div class="ic">✍️</div><div><b>Detailed feedback</b><span>Every correction, saved for you</span></div><span class="chip solid">Step 5</span></div></div>
+<a class="btn-or" href="files/lesson-sample-better-than-expected.pdf">See a sample lesson ↗</a></div>
+<div class="stage"><div class="paper p1"><img src="images/lesson-sample-p1.jpg" alt=""></div><div class="laptop"><div class="scr"><div class="in"><img src="images/lesson-class.jpg" alt=""><span class="rec">Live 1:1</span></div></div><div class="base"></div></div><div class="win"><div class="win-bar"><i></i><i></i><i></i><span>Lesson notes · Your corrections</span></div><div class="win-body"><div class="nt-title">📝 Today's corrections <span class="ex-tag"></span></div>
+<div class="corr"><div class="row"><s>걱정했습니다</s><span class="ar">→</span><b>걱정을 많이 했어요</b></div><div class="why">-습니다 sounds stiff in everyday talk.</div></div>
+<div class="corr"><div class="row"><s>막상 가니까</s><span class="ar">→</span><b>막상 가 보니까</b></div><div class="why">막상 goes with -아/어 보니까.</div></div>
+<div class="corr"><div class="row">🔊 괜찮았어요<span class="ar">→</span><b>[괜차나써요]</b></div><div class="why">ㅎ is silent here.</div></div></div></div><span class="tag t1"><i>●</i>Lesson sheet</span><span class="tag t2"><i>●</i>Live 1:1</span><span class="tag t3"><i>●</i>Detailed feedback</span></div>
+</div></div></section>
+
+<section class="lesson-section alt" id="lesson-levels">
   <div class="wrap">
     <div class="lesson-center">
       <span class="eyebrow">Personalized to your level</span>
@@ -373,7 +479,7 @@
   </div>
 </section>
 
-<section class="lesson-section alt" id="how-it-works">
+<section class="lesson-section" id="how-it-works">
   <div class="wrap">
     <div class="lesson-center">
       <span class="eyebrow">The essentials</span>
@@ -384,14 +490,12 @@
       <div class="lesson-detail"><strong>⏳ Lesson length</strong>Regular lesson: 50 minutes<br>Trial lesson: 25 minutes</div>
       <div class="lesson-detail"><strong>💻 Live online class</strong>Meet me 1:1 on Zoom or Google Meet.</div>
       <div class="lesson-detail"><strong>📂 Materials in one place</strong>Lesson notes, personalized materials, and homework are shared via Notion or Google Drive.</div>
-      <div class="lesson-detail"><strong>🎯 Personalized approach</strong>Lesson topics, materials, and teaching style are adapted to your level, interests, and goals.</div>
       <div class="lesson-detail"><strong>🗓 Flexible scheduling</strong>No fixed weekly schedule is required. Choose each session from my available times.</div>
-      <div class="lesson-detail"><strong>✍️ Practice beyond class</strong>Short, regular exercises help you keep using Korean between lessons.</div>
     </div>
   </div>
 </section>
 
-<section class="lesson-section" id="lesson-pricing">
+<section class="lesson-section alt" id="lesson-pricing">
   <div class="wrap">
     <div class="lesson-center">
       <span class="eyebrow">Transparent pricing</span>
@@ -429,7 +533,7 @@
     <p>Have a question about classes, packages, or availability? Send me a message on Instagram or by email.</p>
     <div class="contact-actions">
       <a class="btn" href="https://ig.me/m/amazing_korean_speaking" target="_blank" rel="noopener noreferrer" aria-label="Message Hani on Instagram">💬 Send an Instagram DM</a>
-      <a class="btn secondary" href="mailto:amazingkoreanspeaking@gmail.com?subject=1%3A1%20Korean%20Lesson%20Inquiry&body=Hi%20Hani%2C%0AI'm%20interested%20in%20your%201%3A1%20Korean%20lessons.%0AClass%20type%20(trial%20or%20regular)%3A%0AKorean%20level%3A%0ATime%20zone%3A%0APreferred%20days%2Ftimes%3A%0AQuestions%3A">✉ Send an email</a>
+      <a class="btn secondary" href="mailto:hello@hanikorean.com?subject=1%3A1%20Korean%20Lesson%20Inquiry&body=Hi%20Hani%2C%0AI'm%20interested%20in%20your%201%3A1%20Korean%20lessons.%0AClass%20type%20(trial%20or%20regular)%3A%0AKorean%20level%3A%0ATime%20zone%3A%0APreferred%20days%2Ftimes%3A%0AQuestions%3A">✉ Send an email</a>
     </div>
     <div class="inquiry-box">
       <h3>What to include in your message</h3>
@@ -440,7 +544,7 @@
         <li>Any questions or learning goals</li>
       </ul>
     </div>
-    <p class="addr">Instagram: @amazing_korean_speaking &nbsp;·&nbsp; amazingkoreanspeaking@gmail.com</p>
+    <p class="addr">Instagram: @amazing_korean_speaking &nbsp;·&nbsp; hello@hanikorean.com</p>
     <p class="disclaimer">An inquiry does not reserve a lesson. I'll confirm availability and payment details before booking.</p>
   </div>
 </section>

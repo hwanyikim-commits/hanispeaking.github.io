@@ -1,0 +1,175 @@
+/* =========================================================
+   Hani, Korean — Blog Design System (blog.css)
+   모든 블로그 글(post.html)에 공통 적용. 글(.md)은 수정할 필요 없음.
+   ========================================================= */
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'GmarketSans';src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');font-weight:500;font-display:swap}
+
+/* ---------- 1. Tokens ---------- */
+:root{
+  /* brand (변경 금지) */
+  --cream:#FAF4E7; --amber:#D9942F; --amber-dark:#B9761E;
+  /* neutrals */
+  --ink:#1E1A17; --text:#3B3530; --muted:#786E65; --faint:#A39A91;
+  --line:#ECE6DE; --bg:#FFFFFF; --soft:#F8F6F2;
+  /* brand tints — 핵심 표현에만 */
+  --amber-tint:#FBF4E8; --amber-text:#9A6113; --hl:#FCE6B4;
+  /* category labels */
+  --c-deep:#2E6B52; --c-ways:#BF4F27; --c-life:#9A6416;
+  /* type scale */
+  --fs-h1:40px; --fs-h2:26px; --fs-h3:19px; --fs-body:17px; --fs-ko:19px; --fs-small:14px; --fs-label:11px;
+  /* spacing */
+  --sp-section:60px; --sp-para:20px; --sp-block:24px;
+  --radius:12px; --measure:780px;
+  --font:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+
+/* ---------- 2. Base & site chrome (기존 유지) ---------- */
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.site-nav{background:var(--cream);border-bottom:1px solid #E7D8BE;padding:0 24px}
+.nav-inner{max-width:1120px;height:76px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{font-size:21px;font-weight:800}
+.nav-links{display:flex;flex-wrap:wrap;gap:30px;align-items:center;font-size:15px;color:#4B443D}
+.nav-links a{padding:28px 0 24px}
+.nav-links .active{color:var(--amber-dark);font-weight:800;border-bottom:2px solid var(--amber)}
+footer{background:#3A2A18;color:#C9BCA8;padding:30px 24px;text-align:center;font-size:13px}
+.error{text-align:center;padding:100px 20px;color:var(--muted)}
+
+/* ---------- 3. Article layout ---------- */
+.wrap{max-width:calc(var(--measure) + 48px);margin:auto;padding:48px 24px 96px}
+.back{display:inline-block;color:var(--muted);font-size:var(--fs-small);margin-bottom:36px}
+.back:hover{color:var(--ink)}
+.category{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark);font-weight:700;margin-bottom:14px}
+h1{font-size:var(--fs-h1);font-weight:800;letter-spacing:-.03em;line-height:1.22;margin:0 0 14px;word-break:keep-all;color:var(--ink)}
+.subtitle{font-size:19px;font-weight:400;line-height:1.6;color:var(--muted);margin:0 0 28px;word-break:keep-all}
+.byline{display:flex;align-items:center;gap:12px;padding-bottom:32px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+.byline img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--soft)}
+.byline .name{font-size:15px;font-weight:700;color:var(--ink);line-height:1.3}
+.meta{font-size:13px;color:var(--faint);line-height:1.4}
+
+/* cover (블로그 목록 카드와 동일 디자인) */
+.cover-card{display:flex;flex-direction:column;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:48px 52px;margin-bottom:var(--sp-section)}
+.lbl{display:inline-block;align-self:flex-start;color:#fff;font-family:'GmarketSans',var(--font);font-size:var(--fs-label);font-weight:500;letter-spacing:.14em;line-height:1;text-transform:uppercase;padding:8px 11px 7px;border-radius:4px}
+.l-deep{background:var(--c-deep)}.l-ways{background:var(--c-ways)}.l-life{background:var(--c-life)}
+.cover-card .c-ko{font-family:'GmarketSans',var(--font);font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--ink);word-break:keep-all;font-size:clamp(38px,5vw,56px);padding-top:6px}
+.cover-card .c-hook{font-size:clamp(19px,2.3vw,24px);font-weight:600;color:#4A443D;word-break:keep-all}
+.cover{width:100%;border-radius:var(--radius);overflow:hidden;margin-bottom:var(--sp-section)}
+.cover img{width:100%;display:block}
+
+/* ---------- 4. Heading & Typography ---------- */
+.article{font-size:var(--fs-body);line-height:1.78;color:var(--text);word-break:keep-all;overflow-wrap:break-word}
+.article p{margin:0 0 var(--sp-para)}
+.article h2{font-size:var(--fs-h2);font-weight:800;letter-spacing:-.022em;line-height:1.35;color:var(--ink);margin:var(--sp-section) 0 18px}
+.article h3{font-size:var(--fs-h3);font-weight:700;line-height:1.4;color:var(--ink);margin:36px 0 12px}
+.article strong{font-weight:700;color:var(--ink)}
+.article mark.hl{background:none;color:inherit;font-weight:inherit;padding:0}
+.article ul,.article ol{padding-left:22px;margin:0 0 var(--sp-para)}
+.article li{margin:6px 0}
+.article blockquote{margin:var(--sp-block) 0;padding:2px 0 2px 20px;border-left:3px solid var(--line);color:var(--muted)}
+.article img,.article video,.article iframe{display:block;width:100%;border-radius:var(--radius);margin:32px 0;border:0}
+.article figcaption{font-size:var(--fs-small);color:var(--faint);margin:-20px 0 32px;text-align:center}
+
+/* ---------- 5. Example Sentence ---------- */
+/* 기본: 박스 없이 한국어 → 영어. 핵심 예문(key)만 옅은 브랜드 배경 */
+.example-box{margin:0 0 var(--sp-block);padding:2px 0 2px 18px;border-left:2px solid var(--line)}
+.example-box .example-ko{font-size:var(--fs-ko);font-weight:600;line-height:1.55;color:var(--ink);margin-bottom:4px}
+.example-box .example-en{font-size:15px;line-height:1.55;color:var(--muted)}
+.example-box .speech-badge{display:block;margin-bottom:6px;font-size:var(--fs-label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.example-box.key-example{background:var(--amber-tint);border-left-color:var(--amber);padding:16px 20px;border-radius:0 var(--radius) var(--radius) 0}
+.example-box.key-example .speech-badge{color:var(--amber-text)}
+.example-box.literal-example .example-ko{color:var(--muted);font-weight:500}
+/* 연속 예문: 위아래로 쌓기(가독성) */
+.example-grid{display:flex;flex-direction:column;gap:18px;margin:0 0 var(--sp-block)}
+.example-grid .example-box{margin:0}
+
+/* ---------- 6. Korean Expression (패턴 규칙 표 / 표현 제목) ---------- */
+.rule-grid{margin:8px 0 32px;border-top:1px solid var(--line)}
+.rule-card{display:grid;grid-template-columns:220px 1fr;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rule-title{font-size:15px;font-weight:700;color:var(--ink);line-height:1.6}
+.rule-line{font-size:16px;line-height:1.6;color:var(--text);grid-column:2}
+.rule-card .rule-line:first-of-type{grid-row:1}
+/* 표현 단위 제목 ([expr]) */
+.article .unit-head{margin-top:72px}
+.article .section-num{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark);margin-bottom:10px}
+.article .unit-title{font-size:34px;font-weight:800;line-height:1.25;letter-spacing:-.02em;color:var(--ink);margin:0 0 8px}
+.article .unit-meaning{font-size:17px;font-weight:500;color:var(--muted);margin:0 0 20px}
+
+/* ---------- 7. Dialogue (화자 표시 통일) ---------- */
+.card-grid{display:flex;flex-direction:column;gap:16px;margin:0 0 var(--sp-block)}
+.dialogue-card,.article .conversation{background:var(--soft);border:0;border-radius:var(--radius);padding:22px 24px;margin:0 0 var(--sp-block)}
+.card-grid .dialogue-card{margin:0}
+.dialogue-label,.article .conversation .mini{display:block;font-size:var(--fs-label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.article .conversation .scene{font-size:15px;color:var(--muted);margin:-6px 0 16px}
+.d-line,.article .conversation .line{display:flex;gap:12px;margin:0 0 14px}
+.d-line:last-child,.article .conversation .line:last-child{margin-bottom:0}
+.d-sp,.article .conversation .speaker{flex:none;width:26px;height:26px;margin-top:2px;display:grid;place-items:center;border-radius:50%;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);font-family:var(--font)}
+.article .d-ko,.article .conversation .kor{font-size:18px;font-weight:600;line-height:1.55;color:var(--ink);margin:0 0 2px}
+.article .d-en,.article .conversation .en{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
+.dialogue-ko,.dialogue-en{font-size:16px;line-height:1.6}
+
+/* ---------- 8. Compare ---------- */
+.card-grid.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;background:var(--bg);margin:0 0 var(--sp-block)}
+.card-grid .compare-card{margin:0}
+.compare-title{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:10px}
+.compare-ko{font-size:17px;font-weight:600;line-height:1.55;color:var(--ink);margin-bottom:6px}
+.compare-en{font-size:14px;line-height:1.55;color:var(--muted)}
+.compare-note{margin-top:14px;font-size:13px;font-weight:600;color:var(--text)}
+.compare-card:last-child{border-color:#E8C68F}
+.compare-card:last-child .compare-title{color:var(--amber-text)}
+
+/* ---------- 9. Learning Tip ([point]) / Recap ---------- */
+.article .point{display:block;background:var(--amber-tint);border:0;border-radius:var(--radius);padding:20px 24px;margin:var(--sp-block) 0 32px}
+.article .point .icon{display:none}
+.article .point b{display:block;font-size:var(--fs-label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:6px}
+.article .point p{font-size:16px;line-height:1.7;margin:0;color:var(--text)}
+.recap-box{margin:var(--sp-section) 0 32px;padding:28px 30px;background:var(--soft);border-radius:var(--radius)}
+.recap-box h2{margin:0 0 16px;font-size:22px}
+.recap-box p:last-child{margin-bottom:0}
+
+/* ---------- 10. Practice & Quiz ([quiz]) ---------- */
+.quiz{border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin:0 0 var(--sp-block)}
+.quiz-q{font-size:var(--fs-ko);font-weight:600;color:var(--ink);line-height:1.55;margin-bottom:16px}
+.quiz-opts{display:flex;flex-wrap:wrap;gap:10px}
+.quiz-opt{font:600 16px/1 var(--font);padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-width:96px}
+.quiz-opt:hover{border-color:var(--amber)}
+.quiz-opt.right{background:var(--amber);border-color:var(--amber);color:#fff}
+.quiz-opt.wrong{color:var(--faint);text-decoration:line-through}
+.quiz-exp{display:none;margin-top:16px;font-size:15px;color:var(--muted)}
+.quiz.done .quiz-exp{display:block}
+
+/* ---------- 11. CTA ---------- */
+.btn,.book-btn,.always-book a{display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border-radius:999px;background:var(--amber);color:#fff;padding:13px 24px;font-size:15px;font-weight:700;transition:background .15s}
+.btn:hover,.book-btn:hover,.always-book a:hover{background:var(--amber-dark)}
+.book-card,.always-book{margin:72px 0 0;padding:32px 34px;background:var(--cream);border:0;border-radius:16px;color:var(--text)}
+.book-eyebrow,.always-book .tag{font-size:var(--fs-label);font-weight:700;letter-spacing:.14em;color:var(--amber-text);margin-bottom:10px}
+.book-title{font-size:23px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--ink);margin-bottom:10px}
+.article .book-text{font-size:16px;line-height:1.7;color:var(--text);margin:0 0 22px}
+.always-book{max-width:var(--measure);margin:72px auto 0;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.always-book h2{font-size:21px;line-height:1.35;margin:4px 0 6px;color:var(--ink)}
+.always-book p{color:var(--muted);font-size:15px;line-height:1.6;margin:0}
+
+/* ---------- 12. Comments ---------- */
+.comments{max-width:var(--measure);margin:72px auto 0;padding-top:40px;border-top:1px solid var(--line)}
+.comments h2{font-weight:800;font-size:22px;letter-spacing:-.02em;margin:0 0 8px}
+.comments p{margin:0 0 6px;color:var(--text);font-size:15px;line-height:1.65}
+.comments .en{color:var(--muted)}
+.comment-note{font-size:12px;color:var(--faint);margin:0 0 22px}
+
+/* ---------- 13. Mobile ---------- */
+@media(max-width:720px){
+  :root{--fs-h1:30px;--fs-h2:22px;--fs-h3:18px;--fs-body:16px;--fs-ko:18px;--sp-section:48px}
+  .nav-inner{height:auto;padding:18px 0;display:block}.brand{display:block;margin-bottom:14px}
+  .nav-links{gap:14px 18px;font-size:14px}.nav-links a{padding:4px 0}
+  .wrap{padding:32px 20px 72px}
+  .subtitle{font-size:17px}
+  .cover-card{padding:30px 24px}
+  .rule-card{grid-template-columns:1fr}.rule-line{grid-column:1}.rule-card .rule-line:first-of-type{grid-row:auto}
+  .card-grid.compare{grid-template-columns:1fr}
+  .dialogue-card,.article .conversation{padding:18px}
+  .book-card,.always-book{padding:26px 22px}
+  .always-book{flex-direction:column;align-items:flex-start}.always-book a{width:100%}
+  .article .unit-title{font-size:28px}
+}

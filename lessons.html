@@ -254,6 +254,11 @@
 .trial-action{display:flex;flex-direction:column;align-items:center;gap:10px}
 .trial-action .btn{font-size:15px;padding:17px 24px;white-space:normal;text-align:center;line-height:1.35;max-width:310px}
 .trial-action span{font-size:12px;color:var(--muted)}
+.pay-link{display:block;margin-top:auto;text-align:center;font-size:14px;font-weight:800;color:var(--brown);border:1.5px solid var(--brown);border-radius:999px;padding:11px 16px;text-decoration:none;transition:background .15s ease,color .15s ease}
+.pay-link:hover{background:var(--brown);color:#fff}
+.lesson-price .coaching+.pay-link{margin-top:14px}
+.trial-action .pay-link{width:100%;max-width:310px;margin-top:2px}
+.trial-price .trial-tip{flex-basis:100%;font-size:13px}
 .regular-plan-label{max-width:940px;margin:0 auto 22px}
 .regular-plan-label span{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--amber-dk)}
 .regular-plan-label h3{font-size:25px;margin-top:6px}
@@ -507,19 +512,20 @@
         <span class="trial-label">🌱 NEW TO MY CLASSES?</span>
         <h3>Start with a trial lesson</h3>
         <p>Get to know my teaching style with a 25-minute 1:1 lesson.</p>
-        <div class="trial-price"><strong>$15.75</strong><span>₩20,000 · 25 minutes</span></div>
+        <div class="trial-price"><strong>$15.75</strong><span>₩20,000 · 25 minutes</span><span class="trial-tip">Want a 50-minute trial? Set the quantity to 2 at checkout.</span></div>
       </div>
       <div class="trial-action">
         <a class="btn" href="https://ig.me/m/amazing_korean_speaking" target="_blank" rel="noopener noreferrer" aria-label="Message Hani about a trial lesson on Instagram">💬 Message Hani About a Trial ↗</a>
         <span>Opens Instagram DM</span>
+        <a class="pay-link" href="https://www.paypal.com/ncp/payment/W2VTYZJS8NYVS" target="_blank" rel="noopener noreferrer">Pay $15.75 with PayPal</a>
       </div>
     </div>
     <div class="regular-plan-label"><span>REGULAR LESSONS</span><h3>Find your rhythm</h3></div>
     <div class="lesson-price-grid">
       <article class="lesson-price"><div class="plan">Single lesson</div><div class="duration">50 minutes · 1 session</div><div class="usd">$42</div></article>
-      <article class="lesson-price"><div class="plan">4-lesson pack</div><div class="duration">50 minutes × 4</div><div class="usd">$168</div></article>
-      <article class="lesson-price highlight"><div class="plan">8-lesson pack</div><div class="duration">50 minutes × 8</div><div class="usd">$325.50</div><div class="coaching">✉ Premium Coaching</div></article>
-      <article class="lesson-price highlight"><div class="plan">16-lesson pack</div><div class="duration">50 minutes × 16</div><div class="usd">$630</div><div class="coaching">✉ Premium Coaching</div></article>
+      <article class="lesson-price"><div class="plan">4-lesson pack</div><div class="duration">50 minutes × 4</div><div class="usd">$168</div><a class="pay-link" href="https://www.paypal.com/ncp/payment/3BPJ47R3SBY8U" target="_blank" rel="noopener noreferrer">Pay with PayPal</a></article>
+      <article class="lesson-price highlight"><div class="plan">8-lesson pack</div><div class="duration">50 minutes × 8</div><div class="usd">$325.50</div><div class="coaching">✉ Premium Coaching</div><a class="pay-link" href="https://www.paypal.com/ncp/payment/JWS8X9G4ZR4EY" target="_blank" rel="noopener noreferrer">Pay with PayPal</a></article>
+      <article class="lesson-price highlight"><div class="plan">16-lesson pack</div><div class="duration">50 minutes × 16</div><div class="usd">$630</div><div class="coaching">✉ Premium Coaching</div><a class="pay-link" href="https://www.paypal.com/ncp/payment/YL39DR3SZGC7U" target="_blank" rel="noopener noreferrer">Pay with PayPal</a></article>
     </div>
     <p class="lesson-note">Payment via PayPal. All prices include the 5% PayPal transaction fee. Ask me about Premium Coaching details for the 8- and 16-lesson packs. Please confirm availability before payment.</p>
     <div class="lesson-pricing-actions"><a class="btn" href="#lesson-contact">Ask about lessons →</a></div>
